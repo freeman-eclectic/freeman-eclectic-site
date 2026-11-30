@@ -14,6 +14,26 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Pheasant Hunting",
+    "productionFilename": "PHEASANT HUNTING HD COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/pheasant-hunting-img_5432.webp",
+    "w": 1200,
+    "h": 1600,
+    "alt": "Pheasant Hunting engraved on a slate coaster",
+    "caption": "Pheasant Hunting"
+  },
+  {
+    "name": "Moose in the Marsh",
+    "productionFilename": "MOOSE MARSH PLATE COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/moose-in-the-marsh-img_5496.webp",
+    "w": 1200,
+    "h": 1600,
+    "alt": "Moose in the Marsh engraved on a slate coaster",
+    "caption": "Moose in the Marsh"
+  },
+  {
     "name": "Ely Canoe Under the Stars",
     "productionFilename": "ELY CANOE UNDER STARS COASTER.png",
     "theme": "Lakes & cabins",
