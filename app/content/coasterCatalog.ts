@@ -13,6 +13,106 @@ export type CoasterCatalogPiece = PieceSpec & {
 };
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
+  {
+    "name": "Canoe on the Shoreline",
+    "productionFilename": "CANOE ON SHORELINE HD COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/canoe-on-the-shoreline-img_5380.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "Canoe on the Shoreline engraved on slate on a wooden cabin table",
+    "caption": "Canoe on the Shoreline"
+  },
+  {
+    "name": "Ely Portage Trail",
+    "productionFilename": "ELY PORTAGE TRAIL COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/ely-portage-trail-img_5389.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "Ely Portage Trail engraved on slate on a wooden cabin table",
+    "caption": "Ely Portage Trail"
+  },
+  {
+    "name": "North Shore • Where the Mosquitoes Are Bigger Than the Fish",
+    "productionFilename": "NORTH SHORE WHERE THE MOSQUITOES ARE BIGGER THAN THE FISH.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/north-shore-where-the-mosquitoes-are-bigger-than-the-fish-img_5622.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "North Shore • Where the Mosquitoes Are Bigger Than the Fish engraved on slate on a wooden cabin table",
+    "caption": "North Shore • Where the Mosquitoes Are Bigger Than the Fish"
+  },
+  {
+    "name": "I Just Need More of the North Shore",
+    "productionFilename": "NORTH SHORE I DON'T NEED THERAPY I JUST NEED MORE OF THE NORTH SHORE COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/i-just-need-more-of-the-north-shore-img_5623.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "I Just Need More of the North Shore engraved on slate on a wooden cabin table",
+    "caption": "I Just Need More of the North Shore"
+  },
+  {
+    "name": "Leave No Trace Except Footprints",
+    "productionFilename": "SASQUATCH LEAVE NO TRACE COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/leave-no-trace-except-footprints-img_5624.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "Leave No Trace Except Footprints engraved on slate on a wooden cabin table",
+    "caption": "Leave No Trace Except Footprints"
+  },
+  {
+    "name": "North Shore Nest",
+    "productionFilename": "NORTH SHORE NEST.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/north-shore-nest-img_5626.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "North Shore Nest engraved on slate on a wooden cabin table",
+    "caption": "North Shore Nest"
+  },
+  {
+    "name": "North Shore Low Gear Living",
+    "productionFilename": "NORTH SHORE LOW GEAR LIVING COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/north-shore-low-gear-living-img_5632.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "North Shore Low Gear Living engraved on slate on a wooden cabin table",
+    "caption": "North Shore Low Gear Living"
+  },
+  {
+    "name": "North Shore Therapy",
+    "productionFilename": "NORTHSHORE THERAPY COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/north-shore-therapy-img_5633.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "North Shore Therapy engraved on slate on a wooden cabin table",
+    "caption": "North Shore Therapy"
+  },
+  {
+    "name": "Sasquatch Coffee Because Adulting Is Hard",
+    "productionFilename": "SASQUATCH COFFEE BECAUSE ADULTING IS HARD COASTER.png",
+    "theme": "Coffee & humor",
+    "src": "/img/sasquatch-coffee-because-adulting-is-hard-img_5634.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "Sasquatch Coffee Because Adulting Is Hard engraved on slate on a wooden cabin table",
+    "caption": "Sasquatch Coffee Because Adulting Is Hard"
+  },
+  {
+    "name": "North Shore • No Rush, No Crowds",
+    "productionFilename": "NORTH SHORE NO RUSH NO CROWDS COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/north-shore-no-rush-no-crowds-img_5635.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "North Shore • No Rush, No Crowds engraved on slate on a wooden cabin table",
+    "caption": "North Shore • No Rush, No Crowds"
+  },
   // P07: owner verified artwork match and presentation on November 27, 2026.
   {
   "name": "Lake Vermillion Cabin",
