@@ -14,6 +14,26 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Ely Canoe Under the Stars",
+    "productionFilename": "ELY CANOE UNDER STARS COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/ely-canoe-under-the-stars-img_5311.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "Ely Canoe Under the Stars engraved on slate on a wooden cabin table",
+    "caption": "Ely Canoe Under the Stars"
+  },
+  {
+    "name": "Pheasant and Barn",
+    "productionFilename": "PHEASANT AND BARN HD COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/pheasant-and-barn-img_5420.webp",
+    "w": 1024,
+    "h": 1024,
+    "alt": "Pheasant and Barn engraved on slate on a wooden cabin table",
+    "caption": "Pheasant and Barn"
+  },
+  {
     "name": "Canoe on the Shoreline",
     "productionFilename": "CANOE ON SHORELINE HD COASTER.png",
     "theme": "Lakes & cabins",
