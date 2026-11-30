@@ -372,7 +372,7 @@ const photographsInPageOrder = [
   ...giftsPrints,
   ...PIECES,
   ...COASTER_CATALOG,
-  ...ADDITIONAL_COASTER_PHOTOS,
+  ...ADDITIONAL_COASTER_PHOTOS.filter((photo) => !COASTER_CATALOG.some((piece) => piece.src === photo.src)),
   customPetPhotograph,
   ...personalisationPrints,
   ...askPrints,
