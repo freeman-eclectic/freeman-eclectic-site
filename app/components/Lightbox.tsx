@@ -82,7 +82,7 @@ export function GalleryPhotograph({
       loading="lazy"
       decoding="async"
       className="block h-auto w-full object-cover object-[50%_62%]"
-      style={{ aspectRatio: `${w} / ${h}` }}
+      style={{ aspectRatio: `auto ${w} / ${h}` }}
     />
   );
   if (!openAtSrc) return image;
@@ -241,7 +241,7 @@ function LightboxPrint({ item, index }: { item: LightboxItem; index: number }) {
         height={h}
         decoding="async"
         className="block h-auto w-full object-cover object-[50%_62%]"
-        style={{ aspectRatio: `${w} / ${h}` }}
+        style={{ aspectRatio: `auto ${w} / ${h}` }}
       />
       <figcaption className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 pt-2.5">
         {caption ? (
