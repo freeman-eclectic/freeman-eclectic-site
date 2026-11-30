@@ -14,6 +14,56 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Fishing Charter at Duluth",
+    "productionFilename": "CHARTER BOAT LEAVING DULUTH HARBOR COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/fishing-charter-at-duluth-img_5355.webp",
+    "w": 4284,
+    "h": 5712,
+    "alt": "Fishing Charter at Duluth engraved on a slate coaster",
+    "caption": "Fishing Charter at Duluth"
+  },
+  {
+    "name": "North Shore Diet Plan",
+    "productionFilename": "NORTH SHORE DIET PLAN.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/north-shore-diet-plan-img_5642.webp",
+    "w": 3024,
+    "h": 4032,
+    "alt": "North Shore Diet Plan engraved on a slate coaster",
+    "caption": "North Shore Diet Plan"
+  },
+  {
+    "name": "Deer Hunter Asleep in the Stand",
+    "productionFilename": "DEER HUNTER SLEEPING IN DEER STAND COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/deer-hunter-asleep-in-the-stand-img_5424.webp",
+    "w": 3024,
+    "h": 4032,
+    "alt": "Deer Hunter Asleep in the Stand engraved on a slate coaster",
+    "caption": "Deer Hunter Asleep in the Stand"
+  },
+  {
+    "name": "Bow Hunter",
+    "productionFilename": "BOW HUNTER HD COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/bow-hunter-img_5425.webp",
+    "w": 3024,
+    "h": 4032,
+    "alt": "Bow Hunter engraved on a slate coaster",
+    "caption": "Bow Hunter"
+  },
+  {
+    "name": "Duck Hunter",
+    "productionFilename": "DUCK HUNTER HD COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/duck-hunter-img_5558.webp",
+    "w": 4284,
+    "h": 5712,
+    "alt": "Duck Hunter engraved on a slate coaster",
+    "caption": "Duck Hunter"
+  },
+  {
     "name": "Pheasant Hunting",
     "productionFilename": "PHEASANT HUNTING HD COASTER.png",
     "theme": "Wildlife & outdoors",
