@@ -22,12 +22,13 @@ import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "About the shop | Freeman Eclectic" },
+    { title: "About Our Minnesota Woodworking & Engraving Shop | Freeman Eclectic" },
     {
       name: "description",
       content:
-        "Cut, carved and engraved by machine, then sanded, fitted and finished by hand. Wood, slate, glass, metal and acrylic, crafted in Minnesota.",
+        "Meet the small Minnesota shop making hardwood games, carved cribbage boards, and engraved gifts in wood, slate, glass, metal, and acrylic.",
     },
+    { tagName: "link", rel: "canonical", href: "https://freeman-eclectic.com/about/" },
   ];
 }
 

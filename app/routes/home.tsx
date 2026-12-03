@@ -19,12 +19,13 @@ import { EMAIL, plainMail } from "~/lib/mail";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "Freeman Eclectic | Crafted to bring people together" },
+    { title: "Freeman Eclectic | Minnesota Handmade Games & Gifts" },
     {
       name: "description",
       content:
-        "Hardwood games, awards, gifts and keepsakes, carved and engraved in a small Minnesota shop and shipped nationwide.",
+        "Minnesota-made cribbage boards, wooden family games, engraved slate coasters, and personalized gifts. Made in a small shop and shipped nationwide.",
     },
+    { tagName: "link", rel: "canonical", href: "https://freeman-eclectic.com/" },
   ];
 }
 

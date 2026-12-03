@@ -22,12 +22,13 @@ import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "For Business | Freeman Eclectic" },
+    { title: "Minnesota Wholesale Gifts & Custom Engraving | Freeman Eclectic" },
     {
       name: "description",
       content:
-        "Personalized wooden Christmas ornaments for realtor client gifts, new-home celebrations and holiday appreciation, plus custom promotional and wholesale engraving made in Minnesota.",
+        "Shop Minnesota-made gifts for your store, or request custom awards, engraved slate coasters, and branded bottle openers from our small shop.",
     },
+    { tagName: "link", rel: "canonical", href: "https://freeman-eclectic.com/for-business/" },
   ];
 }
 

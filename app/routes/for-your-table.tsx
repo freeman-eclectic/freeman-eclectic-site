@@ -25,12 +25,13 @@ import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "For Your Table | Freeman Eclectic" },
+    { title: "Handmade Cribbage Boards, Games & Slate Coasters | Freeman Eclectic" },
     {
       name: "description",
       content:
-        "Handcrafted games, slate coasters and $10 credit-card bottle openers, made in Minnesota. Browse our designs and ask about your favorite.",
+        "Browse Minnesota-made cribbage boards, wooden tabletop games, engraved slate coasters, and scenic bottle openers. Ask about a design or a custom piece.",
     },
+    { tagName: "link", rel: "canonical", href: "https://freeman-eclectic.com/for-your-table/" },
   ];
 }
 

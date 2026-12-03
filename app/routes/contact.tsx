@@ -23,12 +23,13 @@ import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "Contact | Freeman Eclectic" },
+    { title: "Product, Custom Order & Retail Inquiries | Freeman Eclectic" },
     {
       name: "description",
       content:
-        "Email the shop directly, or send a message on Instagram or Facebook. Crafted in Minnesota, shipped nationwide.",
+        "Ask about a finished product, request a custom quote, or inquire about carrying Freeman Eclectic’s Minnesota-made products in your store.",
     },
+    { tagName: "link", rel: "canonical", href: "https://freeman-eclectic.com/contact/" },
   ];
 }
 
