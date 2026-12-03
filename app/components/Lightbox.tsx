@@ -16,7 +16,7 @@ import {
   DialogDescription,
   DialogTitle,
 } from "~/components/ui/dialog";
-import { CONTACT_FORM_URL } from "~/lib/contactForm";
+import { productMailFor } from "~/lib/mail";
 import { withBasePath } from "~/lib/withBasePath";
 
 export type LightboxItem = {
@@ -249,7 +249,7 @@ function LightboxPrint({ item, index }: { item: LightboxItem; index: number }) {
             {caption}
           </span>
         ) : null}
-        {name ? <TextLink href={CONTACT_FORM_URL}>Ask about this piece</TextLink> : null}
+        {name ? <TextLink href={productMailFor(name)}>Ask about this piece</TextLink> : null}
       </figcaption>
     </figure>
   );

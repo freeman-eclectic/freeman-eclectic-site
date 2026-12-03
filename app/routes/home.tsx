@@ -16,7 +16,6 @@ import {
   quotePrints,
 } from "~/content/home";
 import { EMAIL, plainMail } from "~/lib/mail";
-import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -61,8 +60,11 @@ export default function Home() {
               on them. Made in a small Minnesota shop for the table you gather around.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
-              <Btn href={CONTACT_FORM_URL} variant="amber">
+              <Btn href="/contact#custom-work" variant="amber">
                 Request a quote
+              </Btn>
+              <Btn href="/for-business#wholesale" variant="cream">
+                For Retailers
               </Btn>
             </div>
             <p className="mt-6 text-[15px] text-cream-dimmer">
@@ -195,11 +197,11 @@ export default function Home() {
               weeks, and we will confirm a date with your quote.
             </p>
             <div className="mt-8 flex flex-wrap gap-3.5">
-              <Btn href={CONTACT_FORM_URL} variant="ink">
-                Request a quote
+              <Btn href="/contact#custom-work" variant="ink">
+                Request a custom quote
               </Btn>
-              <Btn href={CONTACT_FORM_URL} variant="outline">
-                Ask about a piece
+              <Btn href="/contact#product-inquiries" variant="outline">
+                Ask about a product
               </Btn>
             </div>
             <p className="mt-5 text-[15px] text-ink-soft">

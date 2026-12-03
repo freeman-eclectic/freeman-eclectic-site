@@ -4,6 +4,7 @@ import { Btn } from "./Plate";
 
 const NAV = [
   { to: "/for-business", label: "For Business" },
+  { to: "/for-business#wholesale", label: "For Retailers" },
   { to: "/for-your-table", label: "For Your Table" },
   { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
@@ -43,7 +44,7 @@ export function AshStrip() {
             );
           })}
           <Btn
-            href="/contact"
+            href="/contact#custom-work"
             variant="ink"
             className="mt-1 h-9 min-h-9 w-full px-4 text-[13px] sm:mt-0 sm:w-auto"
           >

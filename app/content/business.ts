@@ -67,10 +67,13 @@ export const giftsPrints: PrintSpec[] = [
 export const wholesalePrints: PrintSpec[] = [
   { src: "/img/back-on-the-north-shore-slate-coaster-img_5639.webp", w: 330, h: 176, l: 3.89, t: 8.11, rot: -1.8, z: 1,
     alt: "A slate coaster engraved “Back on the North Shore, where my wifi is weak but my soul is strong” with an Adirondack chair and a loon",
-    caption: "North Shore-themed coaster." },
-  { src: "/img/five-personalized-monogram-slate-coasters-img_5653.webp", w: 200, h: 240, l: 29.72, t: 12.97, rot: 1.8, z: 3,
-    alt: "A set of five slate coasters, each engraved with its own initial and surname",
-    caption: "Personalized coaster set." },
+    caption: "Engraved slate · Back on the North Shore coaster" },
+  { src: "/img/wooden-farkle-scoring-tray-img_4049.webp", w: 240, h: 180, l: 29.72, t: 12.97, rot: 1.8, z: 3,
+    alt: "Handcrafted wooden Farkle tray with the scoring table engraved on the board",
+    caption: "Wooden games · Farkle scoring tray" },
+  { src: "/img/black-walnut-loon-cribbage-board-img_2837.webp", w: 280, h: 240, l: 60, t: 12.97, rot: -1.4, z: 3,
+    alt: "A round black walnut cribbage board with a loon carved in relief",
+    caption: "Premium cribbage · Walnut loon board" },
 ];
 
 export const materialsPrints: PrintSpec[] = [
@@ -95,7 +98,7 @@ export const orderPrints: PrintSpec[] = [
 export const CAPABILITIES = [
   {
     label: "Round boards",
-    copy: "Cribbage, Chinese checkers, and marble boards, drilled, with 3D carving.",
+    copy: "Cribbage and marble-game boards, drilled and carved in hardwood.",
   },
   {
     label: "Cutting & carving",

@@ -19,7 +19,7 @@ import {
   personalisationPrints,
   type PieceSpec,
 } from "~/content/table";
-import { EMAIL, plainMail } from "~/lib/mail";
+import { EMAIL, plainMail, productMailFor } from "~/lib/mail";
 import { COASTER_CATALOG } from "~/content/coasterCatalog";
 import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
@@ -92,7 +92,6 @@ const GAME_TYPES = [
     pieces: [
       { name: "Coin Drop", src: "/img/wooden-coin-drop-game-set-img_4042.webp", w: 230, h: 190, alt: "Wooden Coin Drop game", caption: "Coin Drop. A handcrafted tabletop game." },
       ...PIECES.filter((piece) => /dots and boxes|Road Trip Find/i.test(piece.name)),
-      { name: "Chinese Checkers", src: "/img/round-wooden-chinese-checkers-board-img_4046.webp", w: 230, h: 190, alt: "Round wooden Chinese Checkers board with marbles", caption: "Chinese Checkers. Round wooden game board." },
     ],
   },
 ] satisfies { name: string; description: string; hero: string | null; pieces: PieceSpec[] }[];
@@ -418,7 +417,7 @@ export default function ForYourTable() {
               <a href="#table-bottle-openers" className="border border-amber-deep bg-amber-deep px-4 py-2 text-sm font-semibold text-white hover:bg-amber">Scenic bottle openers</a>
             </nav>
             <p className="mt-3 flex flex-wrap items-center gap-x-3 text-[15px] text-ink-soft">
-              <TextLink href={CONTACT_FORM_URL}>Ask about a piece</TextLink>
+              <TextLink href="/contact#product-inquiries">Ask about a piece</TextLink>
               <span className="text-brass" aria-hidden="true">
                 &middot;
               </span>
@@ -576,11 +575,11 @@ export default function ForYourTable() {
             <p className="m-0 text-base leading-[1.6] text-ink-soft">
               Cribbage boards for two players or four, so nobody at the table sits out. The round
               ones have the peg holes drilled around the rim and a loon, a cabin, or a ship carved
-              in 3D at the center. Farkle trays with the scoring table engraved in, Chinese
-              checkers, and snakes and ladders.
+              in 3D at the center. We also make Farkle trays with the scoring table
+              engraved in and wooden Snakes and Ladders boards.
             </p>
             <div className="mt-4.5">
-              <TextLink href={CONTACT_FORM_URL}>Ask about a game</TextLink>
+              <TextLink href="/contact#product-inquiries">Ask about a game</TextLink>
             </div>
           </AshPlate>
 
@@ -604,7 +603,7 @@ export default function ForYourTable() {
               Minnesota humor, and make hardwood cutting boards that stay out on the counter.
             </p>
             <div className="mt-4.5">
-              <TextLink href={CONTACT_FORM_URL} tone="khaki">
+              <TextLink href="/contact#product-inquiries" tone="khaki">
                 Ask about a piece
               </TextLink>
             </div>
@@ -845,7 +844,7 @@ export default function ForYourTable() {
               ))}
             </div>
             <div className="mt-[30px] flex flex-wrap gap-3.5">
-              <Btn href={CONTACT_FORM_URL} variant="ink">
+              <Btn href="/contact#product-inquiries" variant="ink">
                 Ask about a piece
               </Btn>
               <Btn href={plainMail} variant="outline">
@@ -889,7 +888,7 @@ function PieceTile({ piece, index }: { piece: PieceSpec; index: number }) {
       <figcaption className="pt-2 font-serif text-[13.5px] italic leading-[1.35] text-ink-soft">
         {caption}
       </figcaption>
-      <TextLink href={CONTACT_FORM_URL}>Ask about this piece</TextLink>
+      <TextLink href={productMailFor(name)}>Ask about this piece</TextLink>
     </figure>
   );
 }

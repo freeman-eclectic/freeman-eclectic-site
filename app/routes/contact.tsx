@@ -18,7 +18,7 @@ import {
   placePrints,
   startingPrints,
 } from "~/content/contact";
-import { EMAIL, plainMail } from "~/lib/mail";
+import { EMAIL, customMail, plainMail, productMail } from "~/lib/mail";
 import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
 export function meta({}: Route.MetaArgs) {
@@ -54,24 +54,18 @@ export default function Contact() {
           <SlatePlate l={20} t={56} w={836} rot={-0.5} z={3} className={full}>
             <Eyebrow className="mb-5">Contact</Eyebrow>
             <h1 className="engrave m-0 font-serif text-[clamp(1.75rem,3.4vw,42px)] font-light leading-[1.12] text-ground text-pretty">
-              Send us an email.
-              <br className="hidden md:inline" />{" "}
-              We read every one.
+              How can we help?
             </h1>
             <p className="mt-[22px] max-w-[700px] text-[17px] leading-[1.6] text-cream-dim">
-              Tell us what you have in mind, in as many or as few words as you like, and we will
-              write back.
+              Ask about a piece you saw, request a custom quote, or get in touch about wholesale.
             </p>
-            <p className="mt-[22px] text-sm font-semibold tracking-[0.06em] text-cream-dimmer">
-              <a href={plainMail} className="text-khaki hover:text-tan">
-                Email us <span aria-hidden="true">&rarr;</span>
-              </a>
-              <span className="font-normal text-brass" aria-hidden="true">
-                &nbsp;&middot;&nbsp;
-              </span>
-              <a href={plainMail} className="font-normal tracking-normal text-tan hover:text-khaki">
-                {EMAIL}
-              </a>
+            <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2">
+              <TextLink href="#product-inquiries" tone="khaki">Product inquiries</TextLink>
+              <TextLink href="#custom-work" tone="khaki">Custom work</TextLink>
+              <TextLink href="/for-business#wholesale" tone="khaki">For Retailers</TextLink>
+            </div>
+            <p className="mt-5 text-sm text-cream-dim">
+              Prefer email? <a href={plainMail} className="text-tan hover:text-khaki">{EMAIL}</a>
             </p>
           </SlatePlate>
           {openingPrints.map((s) => (
@@ -84,13 +78,13 @@ export default function Contact() {
       <Band h={BANDS.starting} className="py-12 xl:py-0">
         <div className={flow}>
           <SlatePlate l={4.44} t={36} w={748} rot={-0.4} z={3} className={full}>
-            <Eyebrow className="mb-[18px]">For a business inquiry</Eyebrow>
-            <h2 className="engrave m-0 mb-4 font-serif text-[clamp(1.4rem,2.7vw,34px)] font-light leading-[1.12] text-ground">
-              Three things, and we can quote it.
+            <Eyebrow className="mb-[18px]">Custom work</Eyebrow>
+            <h2 id="custom-work" className="engrave m-0 mb-4 scroll-mt-16 font-serif text-[clamp(1.4rem,2.7vw,34px)] font-light leading-[1.12] text-ground">
+              Get a quote for a custom project.
             </h2>
             <p className="mt-0 mb-[26px] text-[16.5px] leading-[1.6] text-cream-dim">
-              The quote button opens a short form. Answer these three and we will reply with a price
-              and a ship date.
+              For custom engraving, gifts, awards, or a piece made to order, tell us what
+              you have in mind. We&rsquo;ll confirm pricing and timing.
             </p>
             <Eyebrow tone="brass" className="mb-3 text-[11px]">
               Tell us
@@ -107,22 +101,20 @@ export default function Contact() {
             </div>
             <div className="mt-7 flex flex-wrap gap-3.5">
               <Btn href={CONTACT_FORM_URL} variant="amber">
-                Request a quote
+                Open the custom quote form
               </Btn>
             </div>
             <p className="mt-4 text-[15px] leading-[1.4] text-cream-dimmer">
-              <a href={plainMail} className="text-tan hover:text-khaki">
-                {EMAIL}
-              </a>
+              <TextLink href={customMail} tone="khaki">Email your project details instead</TextLink>
             </p>
           </SlatePlate>
 
           <AshPlate l={60.28} t={40} w={508} rot={0.65} z={3} className={full}>
             <Eyebrow tone="amber" className="mb-4">
-              For your own table
+              Product inquiries
             </Eyebrow>
-            <h2 className="m-0 mb-3.5 font-serif text-[clamp(1.25rem,2.4vw,30px)] font-light italic leading-[1.1] text-ink">
-              Two things, and we can answer.
+            <h2 id="product-inquiries" className="m-0 mb-3.5 scroll-mt-16 font-serif text-[clamp(1.25rem,2.4vw,30px)] font-light italic leading-[1.1] text-ink">
+              Ask about a product you saw.
             </h2>
             <p className="mt-0 mb-[22px] text-base leading-[1.6] text-ink-soft">
               A cribbage board, a Farkle set, a set of coasters, or something you saw here with a
@@ -142,7 +134,7 @@ export default function Contact() {
               ))}
             </div>
             <div className="mt-[22px]">
-              <TextLink href={CONTACT_FORM_URL}>Ask about a piece</TextLink>
+              <TextLink href={productMail}>Email a product inquiry</TextLink>
             </div>
           </AshPlate>
 

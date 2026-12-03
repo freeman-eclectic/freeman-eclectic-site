@@ -17,7 +17,7 @@ import {
   orderPrints,
   wholesalePrints,
 } from "~/content/business";
-import { EMAIL, plainMail } from "~/lib/mail";
+import { EMAIL, plainMail, retailerMail } from "~/lib/mail";
 import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
 export function meta({}: Route.MetaArgs) {
@@ -263,27 +263,30 @@ export default function ForBusiness() {
 
       {/* 3d · wholesale for retailers */}
       <Band h={BANDS.wholesale} className="py-12 xl:h-auto! xl:py-12">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-3 xl:gap-10">
-          <SlatePlate l={43.06} t={34} w={756} rot={0.45} z={2} className="md:col-span-2 xl:static! xl:col-span-3 xl:w-full! xl:max-w-none! xl:rotate-0! xl:px-10 xl:py-9">
+        <section id="wholesale" aria-labelledby="wholesale-heading" className="scroll-mt-8 grid grid-cols-1 gap-8 md:grid-cols-3 xl:gap-10">
+          <SlatePlate className="md:col-span-3 xl:static! xl:w-full! xl:max-w-none! xl:rotate-0! xl:px-10 xl:py-9">
             <Eyebrow className="mb-4">Wholesale for retailers</Eyebrow>
-            <h2 className="engrave m-0 mb-3.5 font-serif text-[clamp(1.4rem,2.4vw,30px)] font-light leading-[1.15] text-ground">
-              Stock that sells in Minnesota.
+            <h2 id="wholesale-heading" className="engrave m-0 mb-3.5 font-serif text-[clamp(1.4rem,2.4vw,30px)] font-light leading-[1.15] text-ground">
+              Minnesota-made pieces for your shop.
             </h2>
-            <p className="m-0 text-base leading-[1.6] text-cream-dim">
-              Slate coasters with a little Minnesota humor sell fastest at our own craft-show booth.
-              We can engrave a batch with your town or your shop&rsquo;s name, and a reorder repeats
-              the approved design exactly.
+            <p className="m-0 max-w-3xl text-base leading-[1.6] text-cream-dim">
+              Ask about North Shore and Northwoods slate coasters, handcrafted wooden games,
+              and premium cribbage boards. For slate, we can also engrave a batch with your
+              town or shop name.
             </p>
-            <div className="mt-4">
-              <TextLink href={CONTACT_FORM_URL} tone="khaki">
-                Request a quote
-              </TextLink>
+            <p className="mt-4 max-w-3xl text-base leading-[1.6] text-cream-dim">
+              Tell us your shop name, location, and which products you&rsquo;re interested in.
+              We&rsquo;ll reply with current options, wholesale pricing, and lead times.
+            </p>
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              <Btn href={retailerMail} variant="amber">Email a retailer inquiry</Btn>
+              <TextLink href={CONTACT_FORM_URL} tone="khaki">Use the inquiry form instead</TextLink>
             </div>
           </SlatePlate>
           {wholesalePrints.map((s) => (
             <Print key={s.src} spec={s} className="xl:static! xl:w-full! xl:max-w-none! xl:rotate-0!" />
           ))}
-        </div>
+        </section>
       </Band>
 
       {/* Promotional opener: a real engraved example and a labeled Freeman Eclectic layout concept. */}

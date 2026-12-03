@@ -37,9 +37,6 @@ export const openingPrints: PrintSpec[] = [
 ];
 
 export const gamesPrints: PrintSpec[] = [
-  { src: "/img/round-wooden-chinese-checkers-board-img_4046.webp", w: 300, h: 200, l: 50.42, t: 3, rot: 2.4, z: 2,
-    alt: "A round wooden Chinese checkers board with colored marbles set in play",
-    caption: "Chinese checkers, turned round and drilled for the marbles." },
   { src: "/img/wooden-snakes-ladders-game-set-img_3872.webp", w: 276, h: 180, l: 74.58, t: 3.67, rot: -2.2, z: 2,
     alt: "A wooden snakes and ladders board engraved across its face, with numbered tokens and a die",
     caption: "Snakes and ladders, engraved across the whole board." },
