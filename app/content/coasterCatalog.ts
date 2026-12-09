@@ -14,6 +14,56 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "I Have No Shelf Control",
+    "productionFilename": "I HAVE NO SHELF CONTROL.png",
+    "theme": "Reading",
+    "src": "/img/no-shelf-control-slate-coaster-img-6415.webp",
+    "w": 616,
+    "h": 578,
+    "alt": "A stack of books and a playful reading quote engraved on slate",
+    "caption": "I Have No Shelf Control · Engraved slate coaster"
+  },
+  {
+    "name": "I Like Big Books and I Cannot Lie",
+    "productionFilename": "I LIKE BIG BOOKS.png",
+    "theme": "Reading",
+    "src": "/img/i-like-big-books-slate-coaster-img-6416.webp",
+    "w": 501,
+    "h": 480,
+    "alt": "A cozy reading chair, an open book, and the Big Books quote engraved on slate",
+    "caption": "I Like Big Books and I Cannot Lie · Engraved slate coaster"
+  },
+  {
+    "name": "I Don't Need a Therapist, I Have a Dog",
+    "productionFilename": "I DON'T NEED A THERAPIST I HAVE A DOG.png",
+    "theme": "Pets",
+    "src": "/img/dog-therapist-slate-coaster-img-6421.webp",
+    "w": 677,
+    "h": 647,
+    "alt": "A dog beside a mug that reads Coffee First, Treats Second, engraved on slate",
+    "caption": "I Don't Need a Therapist, I Have a Dog · Engraved slate coaster"
+  },
+  {
+    "name": "I'll Drink My Coffee While You Rethink That",
+    "productionFilename": "I'LL DRINK MY COFFEE WHILE YOU RETHINK THAT.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-rethink-that-slate-coaster-img-6424.webp",
+    "w": 458,
+    "h": 425,
+    "alt": "A steaming mug and the Rethink That coffee quote engraved on slate",
+    "caption": "I'll Drink My Coffee While You Rethink That · Engraved slate coaster"
+  },
+  {
+    "name": "Coffee Is the Reward",
+    "productionFilename": "COFFEE IS THE REWARD.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-is-the-reward-slate-coaster-img-6424.webp",
+    "w": 513,
+    "h": 493,
+    "alt": "A bear in an Adirondack chair with a mug and the Coffee Is the Reward quote engraved on slate",
+    "caption": "Coffee Is the Reward · Engraved slate coaster"
+  },
+  {
     "name": "Fishing Charter at Duluth",
     "productionFilename": "CHARTER BOAT LEAVING DULUTH HARBOR COASTER.png",
     "theme": "North Shore & landmarks",
