@@ -14,6 +14,16 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Books Are Cheaper Than Therapy",
+    "productionFilename": "BOOKS ARE CHEAPER THAN THERAPY.png",
+    "theme": "Reading",
+    "src": "/img/books-are-cheaper-than-therapy-slate-coaster-cabin.webp",
+    "w": 760,
+    "h": 760,
+    "alt": "Books Are Cheaper Than Therapy engraved on a slate coaster with books and a coffee mug, shown in a cabin setting",
+    "caption": "Books Are Cheaper Than Therapy · Engraved slate coaster"
+  },
+  {
     "name": "I Have No Shelf Control",
     "productionFilename": "I HAVE NO SHELF CONTROL.png",
     "theme": "Reading",
