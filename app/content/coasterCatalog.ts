@@ -14,6 +14,16 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Walleye Below the Surface",
+    "productionFilename": "WALLEYE BELOW THE SURFACE PREMIUM PHOTO.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/walleye-below-the-surface-slate-coaster-cabin.webp",
+    "w": 760,
+    "h": 760,
+    "alt": "Walleye swimming above a rocky lake bed engraved on a slate coaster, shown in the cabin setting",
+    "caption": "Walleye Below the Surface · Engraved slate coaster"
+  },
+  {
     "name": "Books Are Cheaper Than Therapy",
     "productionFilename": "BOOKS ARE CHEAPER THAN THERAPY.png",
     "theme": "Reading",
