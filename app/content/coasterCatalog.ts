@@ -14,6 +14,206 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Eagle Over Split Rock",
+    "productionFilename": "EAGLE OVER SPLIT ROCK PREMIUM ART.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/eagle-over-split-rock-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Eagle Over Split Rock on slate, digital cabin preview",
+    "caption": "Eagle Over Split Rock · Digital slate preview"
+  },
+  {
+    "name": "Split Rock in Winter",
+    "productionFilename": "SPLIT ROCK IN WINTER PREMIUM PHOTO.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/split-rock-in-winter-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Split Rock in Winter on slate, digital cabin preview",
+    "caption": "Split Rock in Winter · Digital slate preview"
+  },
+  {
+    "name": "North Shore After the Storm",
+    "productionFilename": "NORTH SHORE STORM CLEARING PREMIUM PHOTO.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/north-shore-after-the-storm-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "North Shore After the Storm on slate, digital cabin preview",
+    "caption": "North Shore After the Storm · Digital slate preview"
+  },
+  {
+    "name": "Freighter off Split Rock",
+    "productionFilename": "SHIP AND SPLIT ROCK COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/freighter-off-split-rock-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Freighter off Split Rock on slate, digital cabin preview",
+    "caption": "Freighter off Split Rock · Digital slate preview"
+  },
+  {
+    "name": "Minnesota Roots",
+    "productionFilename": "MINNESOTA ROOTSPREMIUM ART COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/minnesota-roots-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Minnesota Roots on slate, digital cabin preview",
+    "caption": "Minnesota Roots · Digital slate preview"
+  },
+  {
+    "name": "Minnesota Lady’s Slippers",
+    "productionFilename": "MINNESOTA LADY SLIPPERS PREMIUM ART.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/minnesota-ladys-slippers-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Minnesota Lady’s Slippers on slate, digital cabin preview",
+    "caption": "Minnesota Lady’s Slippers · Digital slate preview"
+  },
+  {
+    "name": "Grand Marais Cabin",
+    "productionFilename": "GRAND MARAIS CABIN COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/grand-marais-cabin-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Grand Marais Cabin on slate, digital cabin preview",
+    "caption": "Grand Marais Cabin · Digital slate preview"
+  },
+  {
+    "name": "Gunflint Trail Cabin",
+    "productionFilename": "GUNFLINT TRAIL CABIN COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/gunflint-trail-cabin-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Gunflint Trail Cabin on slate, digital cabin preview",
+    "caption": "Gunflint Trail Cabin · Digital slate preview"
+  },
+  {
+    "name": "Ely Loon and Chick",
+    "productionFilename": "ELY LOON AND CHICK COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/ely-loon-and-chick-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Ely Loon and Chick on slate, digital cabin preview",
+    "caption": "Ely Loon and Chick · Digital slate preview"
+  },
+  {
+    "name": "Two Loons in Ely",
+    "productionFilename": "ELY 2 LOON COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/two-loons-in-ely-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Two Loons in Ely on slate, digital cabin preview",
+    "caption": "Two Loons in Ely · Digital slate preview"
+  },
+  {
+    "name": "Ely Kawishiwi Falls",
+    "productionFilename": "ELY KAWISHI FALLS COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/ely-kawishiwi-falls-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Ely Kawishiwi Falls on slate, digital cabin preview",
+    "caption": "Ely Kawishiwi Falls · Digital slate preview"
+  },
+  {
+    "name": "Ely Wolf Under the Northern Lights",
+    "productionFilename": "ELY WOLF COASTER #2.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/ely-wolf-under-the-northern-lights-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Ely Wolf Under the Northern Lights on slate, digital cabin preview",
+    "caption": "Ely Wolf Under the Northern Lights · Digital slate preview"
+  },
+  {
+    "name": "Boundary Waters at Dawn",
+    "productionFilename": "BOUNDARY WATERS DAWN PREMIUM PHOTO.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/boundary-waters-at-dawn-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Boundary Waters at Dawn on slate, digital cabin preview",
+    "caption": "Boundary Waters at Dawn · Digital slate preview"
+  },
+  {
+    "name": "Boundary Waters Morning Paddle",
+    "productionFilename": "BOUNDARY WATERS MORNING PADDLE PREMIUM PHOTO.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/boundary-waters-morning-paddle-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Boundary Waters Morning Paddle on slate, digital cabin preview",
+    "caption": "Boundary Waters Morning Paddle · Digital slate preview"
+  },
+  {
+    "name": "Boundary Waters Northern Lights",
+    "productionFilename": "BOUNDARY WATERS NORTHERN LIGHTS PREMIUM PHOTO.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/boundary-waters-northern-lights-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Boundary Waters Northern Lights on slate, digital cabin preview",
+    "caption": "Boundary Waters Northern Lights · Digital slate preview"
+  },
+  {
+    "name": "Boundary Waters Canoe",
+    "productionFilename": "BOUNDARY WATERS CANOE HD COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/boundary-waters-canoe-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Boundary Waters Canoe on slate, digital cabin preview",
+    "caption": "Boundary Waters Canoe · Digital slate preview"
+  },
+  {
+    "name": "Moonlit Cabin Campfire",
+    "productionFilename": "MOONLIT CABIN CAMPFIRE PREMIUM PHOTO.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/moonlit-cabin-campfire-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Moonlit Cabin Campfire on slate, digital cabin preview",
+    "caption": "Moonlit Cabin Campfire · Digital slate preview"
+  },
+  {
+    "name": "Northwoods Cabin at Night",
+    "productionFilename": "NORTH WOODS CABIN AT NIGHT PREMIUM PHOTO.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/northwoods-cabin-at-night-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Northwoods Cabin at Night on slate, digital cabin preview",
+    "caption": "Northwoods Cabin at Night · Digital slate preview"
+  },
+  {
+    "name": "Snowy Pines",
+    "productionFilename": "SNOWY PINES HD COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/snowy-pines-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Snowy Pines on slate, digital cabin preview",
+    "caption": "Snowy Pines · Digital slate preview"
+  },
+  {
+    "name": "Snowy Winter Cabin",
+    "productionFilename": "SNOWY WINTER CABIN HD COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/snowy-winter-cabin-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Snowy Winter Cabin on slate, digital cabin preview",
+    "caption": "Snowy Winter Cabin · Digital slate preview"
+  },
+  {
     "name": "Walleye Below the Surface",
     "productionFilename": "WALLEYE BELOW THE SURFACE PREMIUM PHOTO.png",
     "theme": "Wildlife & outdoors",
@@ -458,21 +658,21 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "name": "Watching Ore Ship From the Cabin",
     "productionFilename": "WATCHING ORESHIPS FROM THE CABIN HD COASTER.png",
     "theme": "North Shore & landmarks",
-    "src": "/img/lake-patio-freighter-slate-coaster-img_5396.webp",
-    "w": 1024,
-    "h": 1024,
-    "alt": "Watching Ore Ship From the Cabin engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Watching Ore Ship From the Cabin"
+    "src": "/img/watching-ore-ship-from-the-cabin-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Watching Ore Ship From the Cabin on slate, digital cabin preview",
+    "caption": "Watching Ore Ship From the Cabin · Digital slate preview"
   },
   {
     "name": "Tettegouche Shovel Head",
     "productionFilename": "TETTEGOUCHE SHOVEL POINT HD COASTER.png",
     "theme": "North Shore & landmarks",
-    "src": "/img/lake-superior-sea-arch-slate-coaster-img_5391.webp",
-    "w": 1024,
-    "h": 1024,
-    "alt": "Tettegouche Shovel Head engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Tettegouche Shovel Head"
+    "src": "/img/tettegouche-shovel-head-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Tettegouche Shovel Head on slate, digital cabin preview",
+    "caption": "Tettegouche Shovel Head · Digital slate preview"
   },
   {
     "name": "Largemouth Bass",
@@ -826,10 +1026,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   },
 ];
 
-/** Public gallery: only entries backed by existing coaster photographs.
- * Preserve artwork-only candidates for later review, but do not display staged
- * digital composites as though they were engraved physical coasters.
- */
+/** Approved photos and labeled digital presentations. Exclude raw artwork. */
 export const COASTER_CATALOG: CoasterCatalogPiece[] = ALL_CANDIDATE_COASTERS.filter(
   (piece) => !piece.src.includes('/coaster-artwork-'),
 );

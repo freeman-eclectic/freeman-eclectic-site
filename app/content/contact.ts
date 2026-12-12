@@ -28,7 +28,7 @@ export const startingPrints: PrintSpec[] = [
   { src: "/img/personalized-rf-rectangular-cribbage-board-img_5159.webp", w: 290, h: 200, l: 70.14, t: 69.87, rot: 2.2, z: 2,
     alt: "A long straight cribbage board engraved with a monogram",
     caption: "A long board, personalized with a monogram." },
-  { src: "/img/lake-patio-freighter-slate-coaster-img_5396.webp", w: 300, h: 150, l: 6.67, t: 85.26, rot: -1.9, z: 2,
+  { src: "/img/watching-ore-ship-from-the-cabin-slate-cabin-edge.webp", w: 300, h: 150, l: 6.67, t: 85.26, rot: -1.9, z: 2,
     alt: "A slate coaster engraved with a porch view of two Adirondack chairs, a lantern, and a freighter on the lake",
     caption: "Two chairs, a lantern, and a freighter going by. Slate, engraved." },
 ];

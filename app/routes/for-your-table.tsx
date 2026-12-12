@@ -244,15 +244,6 @@ const ADDITIONAL_COASTER_PHOTOS: (PieceSpec & {theme:string})[] = [
     "caption": "Island Lake — photo reference IMG_5397"
   },
   {
-    "name": "Lake Patio Freighter",
-    "theme": "North Shore & landmarks",
-    "src": "/img/lake-patio-freighter-slate-coaster-img_5396.webp",
-    "w": 240,
-    "h": 180,
-    "alt": "Cabin-scene presentation of Lake Patio Freighter engraved on a slate coaster",
-    "caption": "Lake Patio Freighter — photo reference IMG_5396"
-  },
-  {
     "name": "Lake Shoreline",
     "theme": "Lakes & cabins",
     "src": "/img/lake-shoreline-slate-coaster-img_5401.webp",
@@ -260,15 +251,6 @@ const ADDITIONAL_COASTER_PHOTOS: (PieceSpec & {theme:string})[] = [
     "h": 180,
     "alt": "Cabin-scene presentation of Lake Shoreline engraved on a slate coaster",
     "caption": "Lake Shoreline — photo reference IMG_5401"
-  },
-  {
-    "name": "Lake Superior Sea Arch",
-    "theme": "North Shore & landmarks",
-    "src": "/img/lake-superior-sea-arch-slate-coaster-img_5391.webp",
-    "w": 240,
-    "h": 180,
-    "alt": "Cabin-scene presentation of Lake Superior Sea Arch engraved on a slate coaster",
-    "caption": "Lake Superior Sea Arch — photo reference IMG_5391"
   },
   {
     "name": "Largemouth Bass",
