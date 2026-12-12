@@ -417,11 +417,11 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "name": "Leave No Trace Except Footprints",
     "productionFilename": "SASQUATCH LEAVE NO TRACE COASTER.png",
     "theme": "North Shore & landmarks",
-    "src": "/img/leave-no-trace-except-footprints-img_5624-cabin-straight.webp",
-    "w": 621,
-    "h": 621,
-    "alt": "Leave No Trace Except Footprints engraved on slate on a wooden cabin table",
-    "caption": "Leave No Trace Except Footprints"
+    "src": "/img/leave-no-trace-except-footprints-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Leave No Trace Except Footprints on slate, digital cabin preview",
+    "caption": "Leave No Trace Except Footprints · Digital slate preview"
   },
   {
     "name": "North Shore Nest",
