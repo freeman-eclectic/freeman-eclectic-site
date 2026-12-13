@@ -440,7 +440,7 @@ export default function ForYourTable() {
                 ) : (
                   <img
                     src={coasterThemeHero(shelf).src}
-                    alt={`Sample coaster from ${shelf.name}`}
+                    alt={coasterThemeHero(shelf).alt}
                     width={500}
                     height={500}
                     loading="lazy"
@@ -449,6 +449,7 @@ export default function ForYourTable() {
                 )}
                 <span className="block p-3">
                   <span className="block font-serif text-base leading-tight text-ink sm:text-lg">{shelf.name}</span>
+                  <span className="mt-1 block text-xs text-ink-soft">Shown here · {coasterThemeHero(shelf).caption.split(" · ").pop()}</span>
                   <span className="mt-1 block text-xs font-medium text-ink-soft">{shelf.pieces.length} {shelf.pieces.length === 1 ? "design" : "designs"} · View collection</span>
                 </span>
               </a>
@@ -461,7 +462,7 @@ export default function ForYourTable() {
               </span>
             </a>
           </nav>
-          <p className="mt-5 text-center text-xs text-ink-soft">All designs are available by inquiry. Digital concept presentations are identified where finished-product photos are not yet available.</p>
+          <p className="mt-5 text-center text-xs text-ink-soft">All designs are available by inquiry. Each coaster is labeled by image type.</p>
         </section>
       </Band>
 
@@ -712,7 +713,7 @@ export default function ForYourTable() {
               Browse the currently named production designs by theme. More designs from our original collection will be added as their artwork and images are verified.
             </p>
             <p className="mt-3 text-sm text-cream-dim">
-              The selected theme appears below. The gallery shows named production designs, with artwork-only previews clearly marked. Use the category cards near the top to change collections.
+              <strong>Actual Engraved Coaster</strong> shows a photograph of a finished piece. The background may be staged. <strong>Digital Slate Preview</strong> illustrates how the design may look on slate. Natural texture and engraving contrast vary.
             </p>
             <a href="#coaster-theme-browser" className="mt-5 inline-block border border-line/40 px-4 py-2 text-sm font-semibold text-ground hover:border-amber focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber">
               Back to coaster themes

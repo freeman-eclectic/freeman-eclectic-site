@@ -21,7 +21,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Eagle Over Split Rock on slate, digital cabin preview",
-    "caption": "Eagle Over Split Rock · Digital slate preview"
+    "caption": "Eagle Over Split Rock · Digital Slate Preview"
   },
   {
     "name": "Split Rock in Winter",
@@ -31,7 +31,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Split Rock in Winter on slate, digital cabin preview",
-    "caption": "Split Rock in Winter · Digital slate preview"
+    "caption": "Split Rock in Winter · Digital Slate Preview"
   },
   {
     "name": "North Shore After the Storm",
@@ -41,7 +41,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "North Shore After the Storm on slate, digital cabin preview",
-    "caption": "North Shore After the Storm · Digital slate preview"
+    "caption": "North Shore After the Storm · Digital Slate Preview"
   },
   {
     "name": "Freighter off Split Rock",
@@ -51,7 +51,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Freighter off Split Rock on slate, digital cabin preview",
-    "caption": "Freighter off Split Rock · Digital slate preview"
+    "caption": "Freighter off Split Rock · Digital Slate Preview"
   },
   {
     "name": "Minnesota Roots",
@@ -61,7 +61,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Minnesota Roots on slate, digital cabin preview",
-    "caption": "Minnesota Roots · Digital slate preview"
+    "caption": "Minnesota Roots · Digital Slate Preview"
   },
   {
     "name": "Minnesota Lady’s Slippers",
@@ -71,7 +71,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Minnesota Lady’s Slippers on slate, digital cabin preview",
-    "caption": "Minnesota Lady’s Slippers · Digital slate preview"
+    "caption": "Minnesota Lady’s Slippers · Digital Slate Preview"
   },
   {
     "name": "Grand Marais Cabin",
@@ -81,7 +81,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Grand Marais Cabin on slate, digital cabin preview",
-    "caption": "Grand Marais Cabin · Digital slate preview"
+    "caption": "Grand Marais Cabin · Digital Slate Preview"
   },
   {
     "name": "Gunflint Trail Cabin",
@@ -91,7 +91,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Gunflint Trail Cabin on slate, digital cabin preview",
-    "caption": "Gunflint Trail Cabin · Digital slate preview"
+    "caption": "Gunflint Trail Cabin · Digital Slate Preview"
   },
   {
     "name": "Ely Loon and Chick",
@@ -101,7 +101,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Ely Loon and Chick on slate, digital cabin preview",
-    "caption": "Ely Loon and Chick · Digital slate preview"
+    "caption": "Ely Loon and Chick · Digital Slate Preview"
   },
   {
     "name": "Two Loons in Ely",
@@ -111,7 +111,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Two Loons in Ely on slate, digital cabin preview",
-    "caption": "Two Loons in Ely · Digital slate preview"
+    "caption": "Two Loons in Ely · Digital Slate Preview"
   },
   {
     "name": "Ely Kawishiwi Falls",
@@ -121,7 +121,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Ely Kawishiwi Falls on slate, digital cabin preview",
-    "caption": "Ely Kawishiwi Falls · Digital slate preview"
+    "caption": "Ely Kawishiwi Falls · Digital Slate Preview"
   },
   {
     "name": "Ely Wolf Under the Northern Lights",
@@ -131,7 +131,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Ely Wolf Under the Northern Lights on slate, digital cabin preview",
-    "caption": "Ely Wolf Under the Northern Lights · Digital slate preview"
+    "caption": "Ely Wolf Under the Northern Lights · Digital Slate Preview"
   },
   {
     "name": "Boundary Waters at Dawn",
@@ -141,7 +141,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Boundary Waters at Dawn on slate, digital cabin preview",
-    "caption": "Boundary Waters at Dawn · Digital slate preview"
+    "caption": "Boundary Waters at Dawn · Digital Slate Preview"
   },
   {
     "name": "Boundary Waters Morning Paddle",
@@ -151,7 +151,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Boundary Waters Morning Paddle on slate, digital cabin preview",
-    "caption": "Boundary Waters Morning Paddle · Digital slate preview"
+    "caption": "Boundary Waters Morning Paddle · Digital Slate Preview"
   },
   {
     "name": "Boundary Waters Northern Lights",
@@ -161,7 +161,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Boundary Waters Northern Lights on slate, digital cabin preview",
-    "caption": "Boundary Waters Northern Lights · Digital slate preview"
+    "caption": "Boundary Waters Northern Lights · Digital Slate Preview"
   },
   {
     "name": "Boundary Waters Canoe",
@@ -171,7 +171,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Boundary Waters Canoe on slate, digital cabin preview",
-    "caption": "Boundary Waters Canoe · Digital slate preview"
+    "caption": "Boundary Waters Canoe · Digital Slate Preview"
   },
   {
     "name": "Moonlit Cabin Campfire",
@@ -181,7 +181,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Moonlit Cabin Campfire on slate, digital cabin preview",
-    "caption": "Moonlit Cabin Campfire · Digital slate preview"
+    "caption": "Moonlit Cabin Campfire · Digital Slate Preview"
   },
   {
     "name": "Northwoods Cabin at Night",
@@ -191,7 +191,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Northwoods Cabin at Night on slate, digital cabin preview",
-    "caption": "Northwoods Cabin at Night · Digital slate preview"
+    "caption": "Northwoods Cabin at Night · Digital Slate Preview"
   },
   {
     "name": "Snowy Pines",
@@ -201,7 +201,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Snowy Pines on slate, digital cabin preview",
-    "caption": "Snowy Pines · Digital slate preview"
+    "caption": "Snowy Pines · Digital Slate Preview"
   },
   {
     "name": "Snowy Winter Cabin",
@@ -211,7 +211,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Snowy Winter Cabin on slate, digital cabin preview",
-    "caption": "Snowy Winter Cabin · Digital slate preview"
+    "caption": "Snowy Winter Cabin · Digital Slate Preview"
   },
   {
     "name": "Walleye Below the Surface",
@@ -221,7 +221,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 760,
     "h": 760,
     "alt": "Walleye swimming above a rocky lake bed engraved on a slate coaster, shown in the cabin setting",
-    "caption": "Walleye Below the Surface · Engraved slate coaster"
+    "caption": "Walleye Below the Surface · Digital Slate Preview"
   },
   {
     "name": "Books Are Cheaper Than Therapy",
@@ -231,7 +231,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 760,
     "h": 760,
     "alt": "Books Are Cheaper Than Therapy engraved on a slate coaster with books and a coffee mug, shown in a cabin setting",
-    "caption": "Books Are Cheaper Than Therapy · Engraved slate coaster"
+    "caption": "Books Are Cheaper Than Therapy · Digital Slate Preview"
   },
   {
     "name": "I Have No Shelf Control",
@@ -241,7 +241,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 616,
     "h": 578,
     "alt": "A stack of books and a playful reading quote engraved on slate",
-    "caption": "I Have No Shelf Control · Engraved slate coaster"
+    "caption": "I Have No Shelf Control · Actual Engraved Coaster"
   },
   {
     "name": "I Like Big Books and I Cannot Lie",
@@ -251,7 +251,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 501,
     "h": 480,
     "alt": "A cozy reading chair, an open book, and the Big Books quote engraved on slate",
-    "caption": "I Like Big Books and I Cannot Lie · Engraved slate coaster"
+    "caption": "I Like Big Books and I Cannot Lie · Actual Engraved Coaster"
   },
   {
     "name": "I Don't Need a Therapist, I Have a Dog",
@@ -261,7 +261,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 677,
     "h": 647,
     "alt": "A dog beside a mug that reads Coffee First, Treats Second, engraved on slate",
-    "caption": "I Don't Need a Therapist, I Have a Dog · Engraved slate coaster"
+    "caption": "I Don't Need a Therapist, I Have a Dog · Actual Engraved Coaster"
   },
   {
     "name": "I'll Drink My Coffee While You Rethink That",
@@ -271,7 +271,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 458,
     "h": 425,
     "alt": "A steaming mug and the Rethink That coffee quote engraved on slate",
-    "caption": "I'll Drink My Coffee While You Rethink That · Engraved slate coaster"
+    "caption": "I'll Drink My Coffee While You Rethink That · Actual Engraved Coaster"
   },
   {
     "name": "Coffee Is the Reward",
@@ -281,7 +281,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 513,
     "h": 493,
     "alt": "A bear in an Adirondack chair with a mug and the Coffee Is the Reward quote engraved on slate",
-    "caption": "Coffee Is the Reward · Engraved slate coaster"
+    "caption": "Coffee Is the Reward · Actual Engraved Coaster"
   },
   {
     "name": "Fishing Charter at Duluth",
@@ -291,7 +291,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 877,
     "h": 887,
     "alt": "Fishing Charter at Duluth engraved on a slate coaster",
-    "caption": "Fishing Charter at Duluth"
+    "caption": "Fishing Charter at Duluth · Digital Slate Preview"
   },
   {
     "name": "North Shore Diet Plan",
@@ -301,7 +301,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 877,
     "h": 887,
     "alt": "North Shore Diet Plan engraved on a slate coaster",
-    "caption": "North Shore Diet Plan"
+    "caption": "North Shore Diet Plan · Digital Slate Preview"
   },
   {
     "name": "Deer Hunter Asleep in the Stand",
@@ -311,7 +311,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 621,
     "h": 621,
     "alt": "Deer Hunter Asleep in the Stand engraved on a slate coaster",
-    "caption": "Deer Hunter Asleep in the Stand"
+    "caption": "Deer Hunter Asleep in the Stand · Digital Slate Preview"
   },
   {
     "name": "Bow Hunter",
@@ -321,7 +321,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 621,
     "h": 621,
     "alt": "Bow Hunter engraved on a slate coaster",
-    "caption": "Bow Hunter"
+    "caption": "Bow Hunter · Digital Slate Preview"
   },
   {
     "name": "Duck Hunter",
@@ -331,7 +331,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 621,
     "h": 621,
     "alt": "Duck Hunter engraved on a slate coaster",
-    "caption": "Duck Hunter"
+    "caption": "Duck Hunter · Digital Slate Preview"
   },
   {
     "name": "Pheasant Hunting",
@@ -341,7 +341,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 621,
     "h": 621,
     "alt": "Pheasant Hunting engraved on a slate coaster",
-    "caption": "Pheasant Hunting"
+    "caption": "Pheasant Hunting · Digital Slate Preview"
   },
   {
     "name": "Moose in the Marsh",
@@ -351,7 +351,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1200,
     "h": 1600,
     "alt": "Moose in the Marsh engraved on a slate coaster",
-    "caption": "Moose in the Marsh"
+    "caption": "Moose in the Marsh · Actual Engraved Coaster"
   },
   {
     "name": "Ely Canoe Under the Stars",
@@ -361,7 +361,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 621,
     "h": 621,
     "alt": "Ely Canoe Under the Stars engraved on slate on a wooden cabin table",
-    "caption": "Ely Canoe Under the Stars"
+    "caption": "Ely Canoe Under the Stars · Digital Slate Preview"
   },
   {
     "name": "Pheasant and Barn",
@@ -371,7 +371,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Pheasant and Barn engraved on slate on a wooden cabin table",
-    "caption": "Pheasant and Barn"
+    "caption": "Pheasant and Barn · Actual Engraved Coaster"
   },
   {
     "name": "Canoe on the Shoreline",
@@ -381,7 +381,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 621,
     "h": 621,
     "alt": "Canoe on the Shoreline engraved on slate on a wooden cabin table",
-    "caption": "Canoe on the Shoreline"
+    "caption": "Canoe on the Shoreline · Digital Slate Preview"
   },
   {
     "name": "Ely Portage Trail",
@@ -391,7 +391,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Ely Portage Trail engraved on slate on a wooden cabin table",
-    "caption": "Ely Portage Trail"
+    "caption": "Ely Portage Trail · Actual Engraved Coaster"
   },
   {
     "name": "North Shore • Where the Mosquitoes Are Bigger Than the Fish",
@@ -401,7 +401,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 947,
     "h": 767,
     "alt": "North Shore • Where the Mosquitoes Are Bigger Than the Fish engraved on slate on a wooden cabin table",
-    "caption": "North Shore • Where the Mosquitoes Are Bigger Than the Fish"
+    "caption": "North Shore • Where the Mosquitoes Are Bigger Than the Fish · Digital Slate Preview"
   },
   {
     "name": "I Just Need More of the North Shore",
@@ -411,7 +411,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 931,
     "h": 767,
     "alt": "I Just Need More of the North Shore engraved on slate on a wooden cabin table",
-    "caption": "I Just Need More of the North Shore"
+    "caption": "I Just Need More of the North Shore · Digital Slate Preview"
   },
   {
     "name": "Leave No Trace Except Footprints",
@@ -421,7 +421,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Leave No Trace Except Footprints on slate, digital cabin preview",
-    "caption": "Leave No Trace Except Footprints · Digital slate preview"
+    "caption": "Leave No Trace Except Footprints · Digital Slate Preview"
   },
   {
     "name": "North Shore Nest",
@@ -431,7 +431,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 621,
     "h": 621,
     "alt": "North Shore Nest engraved on slate on a wooden cabin table",
-    "caption": "North Shore Nest"
+    "caption": "North Shore Nest · Digital Slate Preview"
   },
   {
     "name": "North Shore Low Gear Living",
@@ -441,7 +441,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 621,
     "h": 621,
     "alt": "North Shore Low Gear Living engraved on slate on a wooden cabin table",
-    "caption": "North Shore Low Gear Living"
+    "caption": "North Shore Low Gear Living · Digital Slate Preview"
   },
   {
     "name": "North Shore Therapy",
@@ -451,7 +451,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 621,
     "h": 621,
     "alt": "North Shore Therapy engraved on slate on a wooden cabin table",
-    "caption": "North Shore Therapy"
+    "caption": "North Shore Therapy · Digital Slate Preview"
   },
   {
     "name": "Sasquatch Coffee Because Adulting Is Hard",
@@ -461,7 +461,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Sasquatch Coffee Because Adulting Is Hard engraved on slate on a wooden cabin table",
-    "caption": "Sasquatch Coffee Because Adulting Is Hard"
+    "caption": "Sasquatch Coffee Because Adulting Is Hard · Actual Engraved Coaster"
   },
   {
     "name": "North Shore • No Rush, No Crowds",
@@ -471,7 +471,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 621,
     "h": 621,
     "alt": "North Shore • No Rush, No Crowds engraved on slate on a wooden cabin table",
-    "caption": "North Shore • No Rush, No Crowds"
+    "caption": "North Shore • No Rush, No Crowds · Digital Slate Preview"
   },
   // P07: owner verified artwork match and presentation on November 27, 2026.
   {
@@ -482,7 +482,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   "w": 1024,
   "h": 1024,
   "alt": "Lake Vermillion Cabin engraved on a Freeman Eclectic slate coaster",
-  "caption": "Lake Vermillion Cabin"
+  "caption": "Lake Vermillion Cabin · Actual Engraved Coaster"
 },
   {
     "name": "Moonlit Walleye",
@@ -492,7 +492,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Moonlit Walleye engraved on slate, shown on a wooden cabin table",
-    "caption": "Moonlit Walleye"
+    "caption": "Moonlit Walleye · Actual Engraved Coaster"
   },
   {
     "name": "Loon on the Lake",
@@ -502,7 +502,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 621,
     "h": 621,
     "alt": "Loon on the Lake engraved on slate, shown on a wooden cabin table",
-    "caption": "Loon on the Lake"
+    "caption": "Loon on the Lake · Digital Slate Preview"
   },
   {
     "name": "Ely Bull Moose",
@@ -512,7 +512,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Ely Bull Moose engraved on slate, shown on a wooden cabin table",
-    "caption": "Ely Bull Moose"
+    "caption": "Ely Bull Moose · Actual Engraved Coaster"
   },
   {
     "name": "Cabin in the Pines",
@@ -522,7 +522,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Cabin in the Pines engraved on slate, shown on a wooden cabin table",
-    "caption": "Cabin in the Pines"
+    "caption": "Cabin in the Pines · Actual Engraved Coaster"
   },
   {
     "name": "Ely Eagle\u2019s Flight",
@@ -532,7 +532,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Ely Eagle\u2019s Flight engraved on slate, shown on a wooden cabin table",
-    "caption": "Ely Eagle\u2019s Flight"
+    "caption": "Ely Eagle\u2019s Flight · Actual Engraved Coaster"
   },
   {
     "name": "Ely Campfire Reflections",
@@ -542,7 +542,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Ely Campfire Reflections engraved on slate, shown on a wooden cabin table",
-    "caption": "Ely Campfire Reflections"
+    "caption": "Ely Campfire Reflections · Actual Engraved Coaster"
   },
   {
     "name": "Ely Canoe",
@@ -552,7 +552,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Ely Canoe engraved on slate, shown on a wooden cabin table",
-    "caption": "Ely Canoe"
+    "caption": "Ely Canoe · Actual Engraved Coaster"
   },
   {
     "name": "Deer Family in the Field at Night",
@@ -562,7 +562,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Deer Family in the Field at Night engraved on slate, shown on a wooden cabin table",
-    "caption": "Deer Family in the Field at Night"
+    "caption": "Deer Family in the Field at Night · Actual Engraved Coaster"
   },
   {
     "name": "Duluth Bridge and Freighter",
@@ -572,7 +572,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Duluth Bridge and Freighter engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Duluth Bridge and Freighter"
+    "caption": "Duluth Bridge and Freighter · Actual Engraved Coaster"
   },
   {
     "name": "Tall Ship",
@@ -582,7 +582,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Tall Ship engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Tall Ship"
+    "caption": "Tall Ship · Actual Engraved Coaster"
   },
   {
     "name": "Angler on Dock",
@@ -592,7 +592,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Angler on Dock engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Angler on Dock"
+    "caption": "Angler on Dock · Actual Engraved Coaster"
   },
   {
     "name": "Northern Lights Over Pines",
@@ -602,7 +602,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Northern Lights Over Pines engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Northern Lights Over Pines"
+    "caption": "Northern Lights Over Pines · Actual Engraved Coaster"
   },
   {
     "name": "Back on the North Shore Where the WiFi Is Weak",
@@ -612,7 +612,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Back on the North Shore Where the WiFi Is Weak engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Back on the North Shore Where the WiFi Is Weak"
+    "caption": "Back on the North Shore Where the WiFi Is Weak · Actual Engraved Coaster"
   },
   {
     "name": "Can't Hear You Over the Loons",
@@ -622,7 +622,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Can't Hear You Over the Loons engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Can't Hear You Over the Loons"
+    "caption": "Can't Hear You Over the Loons · Actual Engraved Coaster"
   },
   {
     "name": "Misty Lake",
@@ -632,7 +632,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Misty Lake engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Misty Lake"
+    "caption": "Misty Lake · Actual Engraved Coaster"
   },
   {
     "name": "Glensheen Mansion",
@@ -642,7 +642,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Glensheen Mansion engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Glensheen Mansion"
+    "caption": "Glensheen Mansion · Actual Engraved Coaster"
   },
   {
     "name": "Ely Burnt Side Lake",
@@ -652,7 +652,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Ely Burnt Side Lake engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Ely Burnt Side Lake"
+    "caption": "Ely Burnt Side Lake · Actual Engraved Coaster"
   },
   {
     "name": "Watching Ore Ship From the Cabin",
@@ -662,7 +662,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Watching Ore Ship From the Cabin on slate, digital cabin preview",
-    "caption": "Watching Ore Ship From the Cabin · Digital slate preview"
+    "caption": "Watching Ore Ship From the Cabin · Digital Slate Preview"
   },
   {
     "name": "Tettegouche Shovel Head",
@@ -672,7 +672,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1254,
     "h": 1254,
     "alt": "Tettegouche Shovel Head on slate, digital cabin preview",
-    "caption": "Tettegouche Shovel Head · Digital slate preview"
+    "caption": "Tettegouche Shovel Head · Digital Slate Preview"
   },
   {
     "name": "Largemouth Bass",
@@ -682,7 +682,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Largemouth Bass engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Largemouth Bass"
+    "caption": "Largemouth Bass · Actual Engraved Coaster"
   },
   {
     "name": "Welcome to the Legendary North",
@@ -692,7 +692,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Welcome to the Legendary North engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Welcome to the Legendary North"
+    "caption": "Welcome to the Legendary North · Actual Engraved Coaster"
   },
   {
     "name": "Lone Lake Dock",
@@ -702,7 +702,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Lone Lake Dock engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Lone Lake Dock"
+    "caption": "Lone Lake Dock · Actual Engraved Coaster"
   },
   {
     "name": "Ely Stars Over the Bay",
@@ -712,7 +712,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Ely Stars Over the Bay engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Ely Stars Over the Bay"
+    "caption": "Ely Stars Over the Bay · Actual Engraved Coaster"
   },
   {
     "name": "Northern Pike",
@@ -722,7 +722,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Northern Pike engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Northern Pike"
+    "caption": "Northern Pike · Actual Engraved Coaster"
   },
   {
     "name": "Vintage Tractor Driver",
@@ -732,7 +732,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 1024,
     "h": 1024,
     "alt": "Vintage Tractor Driver engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Vintage Tractor Driver"
+    "caption": "Vintage Tractor Driver · Actual Engraved Coaster"
   },
   {
     "name": "Today's Plan Is to Drink Coffee",
@@ -742,7 +742,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "w": 820,
     "h": 820,
     "alt": "Today's Plan Is to Drink Coffee engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Today's Plan Is to Drink Coffee"
+    "caption": "Today's Plan Is to Drink Coffee · Digital Slate Preview"
   },
   {
     name: "AITKIN LAKE COASTER",
@@ -752,7 +752,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design AITKIN LAKE COASTER photographed for Freeman Eclectic",
-    caption: "AITKIN LAKE COASTER",
+    caption: "AITKIN LAKE COASTER · Actual Engraved Coaster",
   },
   {
     name: "CABIN WITH LOON HD COASTER",
@@ -762,7 +762,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design CABIN WITH LOON HD COASTER photographed for Freeman Eclectic",
-    caption: "CABIN WITH LOON HD COASTER",
+    caption: "CABIN WITH LOON HD COASTER · Actual Engraved Coaster",
   },
   {
     name: "CARDINAL HD COASTER",
@@ -772,7 +772,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design CARDINAL HD COASTER photographed for Freeman Eclectic",
-    caption: "CARDINAL HD COASTER",
+    caption: "CARDINAL HD COASTER · Actual Engraved Coaster",
   },
   {
     name: "COFFEE IS LIKE DUCT TAPE",
@@ -782,7 +782,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design COFFEE IS LIKE DUCT TAPE photographed for Freeman Eclectic",
-    caption: "COFFEE IS LIKE DUCT TAPE",
+    caption: "COFFEE IS LIKE DUCT TAPE · Actual Engraved Coaster",
   },
   {
     name: "EAGLE OVER LAKE COASTER",
@@ -792,7 +792,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design EAGLE OVER LAKE COASTER photographed for Freeman Eclectic",
-    caption: "EAGLE OVER LAKE COASTER",
+    caption: "EAGLE OVER LAKE COASTER · Actual Engraved Coaster",
   },
   {
     name: "FARM ISLAND LAKE COASTER",
@@ -802,7 +802,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design FARM ISLAND LAKE COASTER photographed for Freeman Eclectic",
-    caption: "FARM ISLAND LAKE COASTER",
+    caption: "FARM ISLAND LAKE COASTER · Actual Engraved Coaster",
   },
   {
     name: "FIRST COFFEE THEN WE QUEST",
@@ -812,7 +812,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design FIRST COFFEE THEN WE QUEST photographed for Freeman Eclectic",
-    caption: "FIRST COFFEE THEN WE QUEST",
+    caption: "FIRST COFFEE THEN WE QUEST · Actual Engraved Coaster",
   },
   {
     name: "HIGHLAND COW COASTER",
@@ -822,7 +822,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design HIGHLAND COW COASTER photographed for Freeman Eclectic",
-    caption: "HIGHLAND COW COASTER",
+    caption: "HIGHLAND COW COASTER · Actual Engraved Coaster",
   },
   {
     name: "I CAME FOR THE SCENERY COASTER",
@@ -832,7 +832,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design I CAME FOR THE SCENERY COASTER photographed for Freeman Eclectic",
-    caption: "I CAME FOR THE SCENERY COASTER",
+    caption: "I CAME FOR THE SCENERY COASTER · Actual Engraved Coaster",
   },
   {
     name: "LIFE AT THE LAKE IS SUPERIOR",
@@ -842,7 +842,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design LIFE AT THE LAKE IS SUPERIOR photographed for Freeman Eclectic",
-    caption: "LIFE AT THE LAKE IS SUPERIOR",
+    caption: "LIFE AT THE LAKE IS SUPERIOR · Actual Engraved Coaster",
   },
   {
     name: "MOONLIT LOON PREMIUM ART COASTER",
@@ -852,7 +852,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design MOONLIT LOON PREMIUM ART COASTER photographed for Freeman Eclectic",
-    caption: "MOONLIT LOON PREMIUM ART COASTER",
+    caption: "MOONLIT LOON PREMIUM ART COASTER · Actual Engraved Coaster",
   },
   {
     name: "NORTH SHORE GOOD COFFEE AND PINE TREES COASTER",
@@ -862,7 +862,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design NORTH SHORE GOOD COFFEE AND PINE TREES COASTER photographed for Freeman Eclectic",
-    caption: "NORTH SHORE GOOD COFFEE AND PINE TREES COASTER",
+    caption: "NORTH SHORE GOOD COFFEE AND PINE TREES COASTER · Actual Engraved Coaster",
   },
   {
     name: "NORTH SHORE LESS SCREEN TIME MORE GREEN TIME COASTER",
@@ -872,7 +872,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design NORTH SHORE LESS SCREEN TIME MORE GREEN TIME COASTER photographed for Freeman Eclectic",
-    caption: "NORTH SHORE LESS SCREEN TIME MORE GREEN TIME COASTER",
+    caption: "NORTH SHORE LESS SCREEN TIME MORE GREEN TIME COASTER · Actual Engraved Coaster",
   },
   {
     name: "NORTH SHORE LIVE WILD COASTER",
@@ -882,7 +882,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design NORTH SHORE LIVE WILD COASTER photographed for Freeman Eclectic",
-    caption: "NORTH SHORE LIVE WILD COASTER",
+    caption: "NORTH SHORE LIVE WILD COASTER · Actual Engraved Coaster",
   },
   {
     name: "SPLIT ROCK LIGHTHOUSE HD COASTER",
@@ -892,7 +892,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design SPLIT ROCK LIGHTHOUSE HD COASTER photographed for Freeman Eclectic",
-    caption: "SPLIT ROCK LIGHTHOUSE HD COASTER",
+    caption: "SPLIT ROCK LIGHTHOUSE HD COASTER · Actual Engraved Coaster",
   },
   {
     name: "THINGS GET A LITTLE WILD IN TWO HARBORS COASTER",
@@ -902,7 +902,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design THINGS GET A LITTLE WILD IN TWO HARBORS COASTER photographed for Freeman Eclectic",
-    caption: "THINGS GET A LITTLE WILD IN TWO HARBORS COASTER",
+    caption: "THINGS GET A LITTLE WILD IN TWO HARBORS COASTER · Actual Engraved Coaster",
   },
   {
     name: "SASQUATCH I DON'T BELIEVE IN HUMANS",
@@ -912,7 +912,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design SASQUATCH I DON'T BELIEVE IN HUMANS photographed for Freeman Eclectic",
-    caption: "SASQUATCH I DON'T BELIEVE IN HUMANS",
+    caption: "SASQUATCH I DON'T BELIEVE IN HUMANS · Actual Engraved Coaster",
   },
   {
     name: "BIG FOOT'S NORTH SHORE TIPS",
@@ -922,7 +922,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     w: 1024,
     h: 1024,
     alt: "Slate coaster design BIG FOOT'S NORTH SHORE TIPS photographed for Freeman Eclectic",
-    caption: "BIG FOOT'S NORTH SHORE TIPS",
+    caption: "BIG FOOT'S NORTH SHORE TIPS · Actual Engraved Coaster",
   },
   {
     name: "CELESTIAL DRAGON COASTER",
