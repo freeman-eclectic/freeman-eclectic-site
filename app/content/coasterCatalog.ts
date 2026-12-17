@@ -14,6 +14,46 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Birch Trail Overlook",
+    "productionFilename": "BIRCH TRAIL OVER LOOK FINE ART.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/birch-trail-overlook-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Birch Trail Overlook on slate, digital cabin preview",
+    "caption": "Birch Trail Overlook · Digital Slate Preview"
+  },
+  {
+    "name": "Bull Moose in Morning Mist",
+    "productionFilename": "BULL MOOSE MORNING MIST.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/bull-moose-in-morning-mist-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Bull Moose in Morning Mist on slate, digital cabin preview",
+    "caption": "Bull Moose in Morning Mist · Digital Slate Preview"
+  },
+  {
+    "name": "Deer at the Stream",
+    "productionFilename": "DEER AT STREAM COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/deer-at-the-stream-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Deer at the Stream on slate, digital cabin preview",
+    "caption": "Deer at the Stream · Digital Slate Preview"
+  },
+  {
+    "name": "Draft Horses Pulling a Wagon",
+    "productionFilename": "DRAFT HORSES PULLING WAGON COASTER.png",
+    "theme": "Farm & country",
+    "src": "/img/draft-horses-pulling-a-wagon-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Draft Horses Pulling a Wagon on slate, digital cabin preview",
+    "caption": "Draft Horses Pulling a Wagon · Digital Slate Preview"
+  },
+  {
     "name": "Dwarven Fighter",
     "productionFilename": "DND FIGHTER MALE DWARF.png",
     "theme": "Fantasy & Gaming",
