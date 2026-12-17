@@ -14,6 +14,106 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Dwarven Fighter",
+    "productionFilename": "DND FIGHTER MALE DWARF.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/dwarven-fighter-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Dwarven Fighter on slate, digital cabin preview",
+    "caption": "Dwarven Fighter · Digital Slate Preview"
+  },
+  {
+    "name": "Sorceress and Spectral Dragon",
+    "productionFilename": "DND FEMALE SORCERER SPECTRAL DRAGON.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/sorceress-and-spectral-dragon-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Sorceress and Spectral Dragon on slate, digital cabin preview",
+    "caption": "Sorceress and Spectral Dragon · Digital Slate Preview"
+  },
+  {
+    "name": "Gooseberry Falls",
+    "productionFilename": "GOOSEBERRY FALLS HD COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/gooseberry-falls-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Gooseberry Falls on slate, digital cabin preview",
+    "caption": "Gooseberry Falls · Digital Slate Preview"
+  },
+  {
+    "name": "Palisade Head",
+    "productionFilename": "PALISADE HEAD HD COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/palisade-head-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Palisade Head on slate, digital cabin preview",
+    "caption": "Palisade Head · Digital Slate Preview"
+  },
+  {
+    "name": "Temperance River Gorge",
+    "productionFilename": "TEMPERANCE RIVER GORGE HD COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/temperance-river-gorge-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Temperance River Gorge on slate, digital cabin preview",
+    "caption": "Temperance River Gorge · Digital Slate Preview"
+  },
+  {
+    "name": "Knife Lake",
+    "productionFilename": "KNIFE LAKE COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/knife-lake-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Knife Lake on slate, digital cabin preview",
+    "caption": "Knife Lake · Digital Slate Preview"
+  },
+  {
+    "name": "Hanging Kettle Lake",
+    "productionFilename": "HANGING KETTLE LAKE COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/hanging-kettle-lake-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Hanging Kettle Lake on slate, digital cabin preview",
+    "caption": "Hanging Kettle Lake · Digital Slate Preview"
+  },
+  {
+    "name": "Ripple Lake",
+    "productionFilename": "RIPPLE LAKE COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/ripple-lake-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Ripple Lake on slate, digital cabin preview",
+    "caption": "Ripple Lake · Digital Slate Preview"
+  },
+  {
+    "name": "Pine Lake",
+    "productionFilename": "PINE LAKE COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/pine-lake-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Pine Lake on slate, digital cabin preview",
+    "caption": "Pine Lake · Digital Slate Preview"
+  },
+  {
+    "name": "Cedar Lake",
+    "productionFilename": "CEDAR LAKE COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/cedar-lake-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Cedar Lake on slate, digital cabin preview",
+    "caption": "Cedar Lake · Digital Slate Preview"
+  },
+  {
     "name": "Eagle Over Split Rock",
     "productionFilename": "EAGLE OVER SPLIT ROCK PREMIUM ART.png",
     "theme": "North Shore & landmarks",
