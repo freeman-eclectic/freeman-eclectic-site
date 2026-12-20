@@ -14,6 +14,46 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Bull Moose Overlook",
+    "productionFilename": "BULL MOOSE OVERLOOK PREMIUM PHOTO.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/bull-moose-overlook-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Bull Moose Overlook on slate, digital cabin preview",
+    "caption": "Bull Moose Overlook · Digital Slate Preview"
+  },
+  {
+    "name": "Deer at the Treeline",
+    "productionFilename": "DEER AT THE TREELINE HD COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/deer-at-the-treeline-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Deer at the Treeline on slate, digital cabin preview",
+    "caption": "Deer at the Treeline · Digital Slate Preview"
+  },
+  {
+    "name": "Bear in the Stream",
+    "productionFilename": "BEAR IN STREAM PLATE COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/bear-in-the-stream-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Bear in the Stream on slate, digital cabin preview",
+    "caption": "Bear in the Stream · Digital Slate Preview"
+  },
+  {
+    "name": "Dragonfly at Sunset",
+    "productionFilename": "DRAGON FLY COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/dragonfly-at-sunset-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Dragonfly at Sunset on slate, digital cabin preview",
+    "caption": "Dragonfly at Sunset · Digital Slate Preview"
+  },
+  {
     "name": "Birch Trail Overlook",
     "productionFilename": "BIRCH TRAIL OVER LOOK FINE ART.png",
     "theme": "Lakes & cabins",
