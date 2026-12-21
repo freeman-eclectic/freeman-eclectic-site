@@ -14,6 +14,176 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "High Falls",
+    "productionFilename": "HIGH FALLS COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/high-falls-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "High Falls on slate, digital cabin preview",
+    "caption": "High Falls · Digital Slate Preview"
+  },
+  {
+    "name": "Ilgen Falls",
+    "productionFilename": "ILGEN FALLS COASTER.png",
+    "theme": "North Shore & landmarks",
+    "src": "/img/ilgen-falls-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Ilgen Falls on slate, digital cabin preview",
+    "caption": "Ilgen Falls · Digital Slate Preview"
+  },
+  {
+    "name": "Fish Lake",
+    "productionFilename": "FISH LAKE COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/fish-lake-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Fish Lake on slate, digital cabin preview",
+    "caption": "Fish Lake · Digital Slate Preview"
+  },
+  {
+    "name": "Itasca Cabin",
+    "productionFilename": "ITASCA CABIN.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/itasca-cabin-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Itasca Cabin on slate, digital cabin preview",
+    "caption": "Itasca Cabin · Digital Slate Preview"
+  },
+  {
+    "name": "Leech Lake Cabin",
+    "productionFilename": "LEECH LAKE CABIN.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/leech-lake-cabin-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Leech Lake Cabin on slate, digital cabin preview",
+    "caption": "Leech Lake Cabin · Digital Slate Preview"
+  },
+  {
+    "name": "Mora Lake",
+    "productionFilename": "MORA LAKE COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/mora-lake-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Mora Lake on slate, digital cabin preview",
+    "caption": "Mora Lake · Digital Slate Preview"
+  },
+  {
+    "name": "Nord Lake",
+    "productionFilename": "NORD LAKE COASTER.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/nord-lake-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Nord Lake on slate, digital cabin preview",
+    "caption": "Nord Lake · Digital Slate Preview"
+  },
+  {
+    "name": "Loon at Dawn",
+    "productionFilename": "LOON AT DAWN HD COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/loon-at-dawn-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Loon at Dawn on slate, digital cabin preview",
+    "caption": "Loon at Dawn · Digital Slate Preview"
+  },
+  {
+    "name": "Loon and Chick by Moonlight",
+    "productionFilename": "LOON PLATE COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/loon-and-chick-by-moonlight-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Loon and Chick by Moonlight on slate, digital cabin preview",
+    "caption": "Loon and Chick by Moonlight · Digital Slate Preview"
+  },
+  {
+    "name": "Fisherman on a Boat",
+    "productionFilename": "FISHERMAN ON BOAT COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/fisherman-on-a-boat-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Fisherman on a Boat on slate, digital cabin preview",
+    "caption": "Fisherman on a Boat · Digital Slate Preview"
+  },
+  {
+    "name": "Fly Fishing in Lanesboro",
+    "productionFilename": "FLY FISHERMAN IN LANESBORO HD COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/fly-fishing-in-lanesboro-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Fly Fishing in Lanesboro on slate, digital cabin preview",
+    "caption": "Fly Fishing in Lanesboro · Digital Slate Preview"
+  },
+  {
+    "name": "Deer Portrait",
+    "productionFilename": "DEER PLATE COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/deer-portrait-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Deer Portrait on slate, digital cabin preview",
+    "caption": "Deer Portrait · Digital Slate Preview"
+  },
+  {
+    "name": "Coffee Because Some Mornings Even the Coffee Needs Coffee",
+    "productionFilename": "COFFEE BECAUSE SOME DAYS COFFEE NEEDS COFFEE.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-because-some-mornings-even-the-coffee-needs-coffee-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Coffee Because Some Mornings Even the Coffee Needs Coffee on slate, digital cabin preview",
+    "caption": "Coffee Because Some Mornings Even the Coffee Needs Coffee · Digital Slate Preview"
+  },
+  {
+    "name": "Coffee Is My Friend",
+    "productionFilename": "COFFEE IS MY FRIEND.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-is-my-friend-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Coffee Is My Friend on slate, digital cabin preview",
+    "caption": "Coffee Is My Friend · Digital Slate Preview"
+  },
+  {
+    "name": "I Run on Coffee and Sarcasm",
+    "productionFilename": "I RUN ON COFFEE AND SARCASM.png",
+    "theme": "Coffee & humor",
+    "src": "/img/i-run-on-coffee-and-sarcasm-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "I Run on Coffee and Sarcasm on slate, digital cabin preview",
+    "caption": "I Run on Coffee and Sarcasm · Digital Slate Preview"
+  },
+  {
+    "name": "I Just Want to Pet All of the Dogs",
+    "productionFilename": "I JUST WANT TO PET ALL OF THE DOGS.png",
+    "theme": "Pets",
+    "src": "/img/i-just-want-to-pet-all-of-the-dogs-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "I Just Want to Pet All of the Dogs on slate, digital cabin preview",
+    "caption": "I Just Want to Pet All of the Dogs · Digital Slate Preview"
+  },
+  {
+    "name": "Life Is Better With Dogs",
+    "productionFilename": "LIFE IS BETTER WITH DOGS.png",
+    "theme": "Pets",
+    "src": "/img/life-is-better-with-dogs-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Life Is Better With Dogs on slate, digital cabin preview",
+    "caption": "Life Is Better With Dogs · Digital Slate Preview"
+  },
+  {
     "name": "Bull Moose Overlook",
     "productionFilename": "BULL MOOSE OVERLOOK PREMIUM PHOTO.png",
     "theme": "Wildlife & outdoors",
