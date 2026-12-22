@@ -14,6 +14,106 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Mille Lacs Lake",
+    "productionFilename": "MILLE LACS LAKE COASTER UPDATED 09-27-2026.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/mille-lacs-lake-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Mille Lacs Lake on slate, digital cabin preview",
+    "caption": "Mille Lacs Lake · Digital Slate Preview"
+  },
+  {
+    "name": "Minnesota Scenic Series - Moose Country",
+    "productionFilename": "MINNESOTA SCENIC SERIES MOOSE COUNTRY.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/minnesota-scenic-series-moose-country-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Minnesota Scenic Series - Moose Country on slate, digital cabin preview",
+    "caption": "Minnesota Scenic Series - Moose Country · Digital Slate Preview"
+  },
+  {
+    "name": "Minnesota Scenic Series - Loon Sunset",
+    "productionFilename": "MINNESOTA SCENIC SERIES- LOON SUNSET.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/minnesota-scenic-series-loon-sunset-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Minnesota Scenic Series - Loon Sunset on slate, digital cabin preview",
+    "caption": "Minnesota Scenic Series - Loon Sunset · Digital Slate Preview"
+  },
+  {
+    "name": "Minnesota Scenic Series - Loon With Chick",
+    "productionFilename": "MINNESOTA SCENIC SERIES- LOON WITH CHICK.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/minnesota-scenic-series-loon-with-chick-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Minnesota Scenic Series - Loon With Chick on slate, digital cabin preview",
+    "caption": "Minnesota Scenic Series - Loon With Chick · Digital Slate Preview"
+  },
+  {
+    "name": "A Yawn Is a Silent Scream for Coffee",
+    "productionFilename": "A YAWN IS A SILENT SCREAM FOR COFFEE.png",
+    "theme": "Coffee & humor",
+    "src": "/img/a-yawn-is-a-silent-scream-for-coffee-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "A Yawn Is a Silent Scream for Coffee on slate, digital cabin preview",
+    "caption": "A Yawn Is a Silent Scream for Coffee · Digital Slate Preview"
+  },
+  {
+    "name": "Coffee Because Adulting Without Caffeine Is Just Gambling",
+    "productionFilename": "COFFEE BECAUSE ADULTING IS JUST GAMBLING.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-because-adulting-without-caffeine-is-just-gambling-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Coffee Because Adulting Without Caffeine Is Just Gambling on slate, digital cabin preview",
+    "caption": "Coffee Because Adulting Without Caffeine Is Just Gambling · Digital Slate Preview"
+  },
+  {
+    "name": "Coffee Because Functioning on Three Hours of Sleep Is Not Sustainable",
+    "productionFilename": "COFFEE BECAUSE FUNCTIONING ON THREE HOURS OF SLEEP.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-because-functioning-on-three-hours-of-sleep-is-not-sustainable-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Coffee Because Functioning on Three Hours of Sleep Is Not Sustainable on slate, digital cabin preview",
+    "caption": "Coffee Because Functioning on Three Hours of Sleep Is Not Sustainable · Digital Slate Preview"
+  },
+  {
+    "name": "Coffee Doesn't Ask Silly Questions",
+    "productionFilename": "COFFEE DOESN'T ASK SILLY QUESTIONS.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-doesn-t-ask-silly-questions-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Coffee Doesn't Ask Silly Questions on slate, digital cabin preview",
+    "caption": "Coffee Doesn't Ask Silly Questions · Digital Slate Preview"
+  },
+  {
+    "name": "Coffee Is Not Just a Beverage",
+    "productionFilename": "COFFEE NOT JUST A BEVERAGE.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-is-not-just-a-beverage-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Coffee Is Not Just a Beverage on slate, digital cabin preview",
+    "caption": "Coffee Is Not Just a Beverage · Digital Slate Preview"
+  },
+  {
+    "name": "Coffee the Official Sponsor",
+    "productionFilename": "COFFEE THE OFFICIAL SPONSOR.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-the-official-sponsor-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Coffee the Official Sponsor on slate, digital cabin preview",
+    "caption": "Coffee the Official Sponsor · Digital Slate Preview"
+  },
+  {
     "name": "High Falls",
     "productionFilename": "HIGH FALLS COASTER.png",
     "theme": "North Shore & landmarks",
