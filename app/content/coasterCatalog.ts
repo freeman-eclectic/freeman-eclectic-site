@@ -14,6 +14,36 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Coffee First, Adulting Second",
+    "productionFilename": "COFFEE FIRST ADULTING SECOND.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-first-adulting-second-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Coffee First, Adulting Second on slate, digital cabin preview",
+    "caption": "Coffee First, Adulting Second · Digital Slate Preview"
+  },
+  {
+    "name": "Coffee Warms the Soul",
+    "productionFilename": "COFFEE WARMS THE SOUL COASTER.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-warms-the-soul-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Coffee Warms the Soul on slate, digital cabin preview",
+    "caption": "Coffee Warms the Soul · Digital Slate Preview"
+  },
+  {
+    "name": "Coffee Because Mornings Are Hard",
+    "productionFilename": "COFFEE BECAUSE MORNINGS ARE HARD.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-because-mornings-are-hard-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Coffee Because Mornings Are Hard on slate, digital cabin preview",
+    "caption": "Coffee Because Mornings Are Hard · Digital Slate Preview"
+  },
+  {
     "name": "Mille Lacs Lake",
     "productionFilename": "MILLE LACS LAKE COASTER UPDATED 09-27-2026.png",
     "theme": "Lakes & cabins",
