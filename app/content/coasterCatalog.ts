@@ -14,6 +14,56 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Lakeside Evening",
+    "productionFilename": "LAKE SIDE EVENING PREMIUM ART.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/lakeside-evening-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Lakeside Evening on slate, digital cabin preview",
+    "caption": "Lakeside Evening · Digital Slate Preview"
+  },
+  {
+    "name": "Life Is Better at the Lake",
+    "productionFilename": "LIFE IS BETTER AT THE LAKE PREMIUM ART.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/life-is-better-at-the-lake-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Life Is Better at the Lake on slate, digital cabin preview",
+    "caption": "Life Is Better at the Lake · Digital Slate Preview"
+  },
+  {
+    "name": "Minnesota Scenic Series - Cabin by the Lake",
+    "productionFilename": "MINNESOTA SCENIC SERIES- CABIN BY THE LAKE.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/minnesota-scenic-series-cabin-by-the-lake-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Minnesota Scenic Series - Cabin by the Lake on slate, digital cabin preview",
+    "caption": "Minnesota Scenic Series - Cabin by the Lake · Digital Slate Preview"
+  },
+  {
+    "name": "Minnesota Scenic Series - Lakefront Retreat",
+    "productionFilename": "MINNESOTA SCENIC SERIES- LAKE FRONT RETREAT.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/minnesota-scenic-series-lakefront-retreat-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Minnesota Scenic Series - Lakefront Retreat on slate, digital cabin preview",
+    "caption": "Minnesota Scenic Series - Lakefront Retreat · Digital Slate Preview"
+  },
+  {
+    "name": "Moose Portrait",
+    "productionFilename": "MOOSE PLATE COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/moose-portrait-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Moose Portrait on slate, digital cabin preview",
+    "caption": "Moose Portrait · Digital Slate Preview"
+  },
+  {
     "name": "Coffee First, Adulting Second",
     "productionFilename": "COFFEE FIRST ADULTING SECOND.png",
     "theme": "Coffee & humor",
