@@ -14,6 +14,36 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "First I Drink Coffee Then I Do Things",
+    "productionFilename": "FIRST I DRINK COFFEE THEN I DO THINGS.png",
+    "theme": "Coffee & humor",
+    "src": "/img/first-i-drink-coffee-then-i-do-things-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "First I Drink Coffee Then I Do Things on slate, digital cabin preview",
+    "caption": "First I Drink Coffee Then I Do Things · Digital Slate Preview"
+  },
+  {
+    "name": "I Don’t Need Therapy Just Coffee",
+    "productionFilename": "I DON'T NEED THERAPY JUST COFFEE COASTER.png",
+    "theme": "Coffee & humor",
+    "src": "/img/i-dont-need-therapy-just-coffee-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "I Don’t Need Therapy Just Coffee on slate, digital cabin preview",
+    "caption": "I Don’t Need Therapy Just Coffee · Digital Slate Preview"
+  },
+  {
+    "name": "Sometimes I Like Coffee, Sometimes I Like People",
+    "productionFilename": "SOME DAYS I LIKE COFFEE AND SOME DAYS I LIKE PEOPLE.png",
+    "theme": "Coffee & humor",
+    "src": "/img/sometimes-i-like-coffee-sometimes-i-like-people-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Sometimes I Like Coffee, Sometimes I Like People on slate, digital cabin preview",
+    "caption": "Sometimes I Like Coffee, Sometimes I Like People · Digital Slate Preview"
+  },
+  {
     "name": "Lakeside Evening",
     "productionFilename": "LAKE SIDE EVENING PREMIUM ART.png",
     "theme": "Lakes & cabins",
