@@ -16,6 +16,7 @@ import {
   placePrints,
   quotePrints,
 } from "~/content/home";
+import { CORE_PRINCIPLES } from "~/content/about";
 import { EMAIL, plainMail } from "~/lib/mail";
 
 export function meta({}: Route.MetaArgs) {
@@ -60,8 +61,9 @@ export default function Home() {
               people together.
             </h1>
             <p className="mt-7 max-w-[620px] text-[19px] leading-[1.62] text-cream-dim">
-              Cribbage boards, family games, engraved slate and glass, and awards with your name
-              on them. Made in a small Minnesota shop for the table you gather around.
+              Family games for nights away from screens. Coasters that start conversations.
+              Personalized gifts and awards that preserve memories. Crafted in a small Minnesota
+              shop for the people and moments that matter.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Btn href="/for-your-table" variant="amber">
@@ -81,7 +83,7 @@ export default function Home() {
               </a>
             </p>
             <div className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-1">
-              <TextLink href="/about#core-principles" tone="khaki">Our core principles</TextLink>
+              <TextLink href="#home-core-principles" tone="khaki">Our core principles</TextLink>
               <TextLink href="https://g.page/r/Ceqm_ECuFSqdEAE/review" tone="khaki">Leave a Google review</TextLink>
             </div>
             </div>
@@ -104,9 +106,17 @@ export default function Home() {
         <section aria-labelledby="home-core-principles" className="bg-ground p-6 text-ink shadow-print sm:p-8">
           <Eyebrow tone="amber" className="mb-3">Freeman Eclectic</Eyebrow>
           <h2 id="home-core-principles" className="scroll-mt-20 font-serif text-3xl italic">Our five core principles.</h2>
-          <ul className="mt-5 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-5">
-            {["Quality before shortcuts", "Distinctive, not disposable", "Made to connect people", "Rooted in place and shared values", "Crafted with intention"].map((principle) => (
-              <li key={principle} className="border-t border-line pt-3 font-serif text-lg">{principle}</li>
+          <p className="mt-3 max-w-3xl text-base leading-relaxed text-ink-soft">
+            What makes Freeman Eclectic different is not simply what we make, but why and how we make it.
+            These five principles guide the pieces that leave our shop.
+          </p>
+          <ul className="mt-6 grid list-none gap-6 p-0 sm:grid-cols-2 lg:grid-cols-3">
+            {CORE_PRINCIPLES.map(({ title, detail, link, label }) => (
+              <li key={title} className="border-t border-line pt-4">
+                <h3 className="font-serif text-xl leading-snug text-ink">{title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink-soft">{detail}</p>
+                <TextLink href={link}>{label}</TextLink>
+              </li>
             ))}
           </ul>
           <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-1">

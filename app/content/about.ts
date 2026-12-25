@@ -132,3 +132,38 @@ export const STANDARD_TESTS = [
   { n: "03", test: "Worth the price", note: "The material, carving, engraving, and finish all hold up." },
   { n: "04", test: "Worth our name", note: "We would be glad to see it on a shelf years from now." },
 ];
+
+
+/** Customer-facing examples of the five approved core principles in BRAND.md. */
+export const CORE_PRINCIPLES = [
+  {
+    title: "Quality before shortcuts",
+    detail: "Careful material choices, precise machining, and inspection of the fit and finish. Speed never takes priority over the finished piece.",
+    link: "/about#product-standard",
+    label: "See our quality standard",
+  },
+  {
+    title: "Distinctive, not disposable",
+    detail: "Our black walnut loon cribbage board shows real three-dimensional relief carving. We make pieces that are worth keeping.",
+    link: "/for-your-table#table-games",
+    label: "Explore our carved boards",
+  },
+  {
+    title: "Made to connect people",
+    detail: "Family game nights, coasters that start conversations, and personalized gifts that preserve memories. More time together, away from screens.",
+    link: "/for-your-table",
+    label: "Discover games and gifts",
+  },
+  {
+    title: "Rooted in place and shared values",
+    detail: "Split Rock, Minnesota lakes, Northwoods wildlife, and respectful Americana celebrate the places and traditions we share.",
+    link: "/for-your-table#coaster-theme-browser",
+    label: "Explore Minnesota designs",
+  },
+  {
+    title: "Crafted with intention",
+    detail: "CNC carving and laser engraving provide precision; design judgment, attention to detail and hands-on finishing make the difference.",
+    link: "/for-business",
+    label: "See our completed work",
+  },
+] as const;

@@ -7,6 +7,7 @@ import { CatRow, MaterialsStrip, TextLink } from "~/components/Bits";
 import { Print } from "~/components/Print";
 import {
   BANDS,
+  CORE_PRINCIPLES,
   HARDWOODS,
   PROCESS_SPLIT,
   STANDARD_TESTS,
@@ -150,7 +151,7 @@ export default function About() {
             <Eyebrow tone="amber" className="mb-[18px]">
               The standard
             </Eyebrow>
-            <h2 className="m-0 font-serif text-[clamp(1.6rem,2.95vw,36px)] font-light leading-[1.15] text-ink">
+            <h2 id="product-standard" className="m-0 scroll-mt-20 font-serif text-[clamp(1.6rem,2.95vw,36px)] font-light leading-[1.15] text-ink">
               What has to be true before a piece joins the line.
             </h2>
             <p className="mt-3.5 text-[16.5px] leading-[1.6] text-ink-soft">
@@ -181,9 +182,13 @@ export default function About() {
         <section aria-labelledby="core-principles" className="bg-ground p-7 text-ink shadow-print sm:p-10">
           <Eyebrow tone="amber" className="mb-4">What guides our work</Eyebrow>
           <h2 id="core-principles" className="scroll-mt-20 font-serif text-3xl italic">Our five core principles.</h2>
-          <ul className="mt-6 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
-            {["Quality before shortcuts", "Distinctive, not disposable", "Made to connect people", "Rooted in place and shared values", "Crafted with intention"].map((principle) => (
-              <li key={principle} className="border-t border-line pt-3 font-serif text-xl">{principle}</li>
+          <ul className="mt-6 grid list-none gap-6 p-0 sm:grid-cols-2 lg:grid-cols-3">
+            {CORE_PRINCIPLES.map(({ title, detail, link, label }) => (
+              <li key={title} className="border-t border-line pt-4">
+                <h3 className="font-serif text-xl leading-snug text-ink">{title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink-soft">{detail}</p>
+                <TextLink href={link}>{label}</TextLink>
+              </li>
             ))}
           </ul>
           <p className="mt-7 max-w-2xl text-ink-soft">We want each piece to earn a place in your home and give friends and families a reason to gather.</p>
