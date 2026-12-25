@@ -10,6 +10,8 @@ import type { PieceSpec } from "./table";
 export type CoasterCatalogPiece = PieceSpec & {
   theme: string;
   productionFilename: string;
+  /** Temporarily hide a presentation rejected by the owner while keeping the design available. */
+  imageReviewHold?: boolean;
 };
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
@@ -1159,6 +1161,7 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "productionFilename": "NORTHERN LIGHTS OVER THE PINES.png",
     "theme": "Lakes & cabins",
     "src": "/img/aurora-lake-slate-coaster-img_5373.webp",
+    "imageReviewHold": true,
     "w": 1024,
     "h": 1024,
     "alt": "Northern Lights Over Pines engraved on a Freeman Eclectic slate coaster in a cabin setting",

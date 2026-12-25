@@ -336,7 +336,7 @@ const coasterShelves = COASTER_THEMES.map((name) => ({
 const coasterThemeHero = (shelf: (typeof coasterShelves)[number]) =>
   shelf.name === "Wildlife & outdoors"
     ? shelf.pieces.find((piece) => piece.src === "/img/eagle-over-lake-slate-coaster-img_5455.webp") ?? shelf.pieces[0]
-    : shelf.pieces[0];
+    : shelf.pieces.find((piece) => !piece.imageReviewHold) ?? shelf.pieces[0];
 
 
 /** Names match the engraving PNG files received November 16, 2026. */
@@ -360,7 +360,7 @@ const photographsInPageOrder = [
   ...GAME_TYPES.flatMap((game) => game.pieces).filter((piece) => !PIECES.some((existing) => existing.src === piece.src)),
   ...giftsPrints,
   ...PIECES.filter((piece) => !/dots and boxes|road trip|mancala|license plate/i.test(piece.name)),
-  ...COASTER_CATALOG,
+  ...COASTER_CATALOG.filter((piece) => !piece.imageReviewHold),
   customPetPhotograph,
   ...personalisationPrints,
   ...askPrints,
@@ -760,7 +760,9 @@ export default function ForYourTable() {
                 {shelf.pieces.length > 0 ? (
                   <div className="mt-6 grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-8 xl:grid-cols-3 xl:gap-10">
                     {shelf.pieces.map((piece, j) =>
-                      isArtworkPreview(piece) ? (
+                      piece.imageReviewHold ? (
+                        <CoasterPhotoHold key={piece.src} piece={piece} />
+                      ) : isArtworkPreview(piece) ? (
                         <div key={piece.src} className="self-start h-fit border border-line/40 bg-slate-plate p-4">
                           <span className="mb-3 inline-block border border-line/40 px-3 py-1 text-xs font-semibold text-cream-dim">Digital cabin-scene preview — not a finished-product photograph</span>
                           <CoasterSceneImage piece={piece} />
@@ -907,7 +909,19 @@ function InquiryLinks({ name, dark = false }: { name: string; dark?: boolean }) 
   );
 }
 
+function CoasterPhotoHold({ piece }: { piece: (typeof COASTER_CATALOG)[number] }) {
+  return (
+    <article className="self-start border border-line bg-ground p-6 text-ink shadow-print">
+      <Eyebrow tone="amber" className="mb-3">Photo update</Eyebrow>
+      <h3 className="font-serif text-xl">{piece.name}</h3>
+      <p className="mt-3 text-sm leading-relaxed text-ink-soft">An updated product image is in preparation. This design remains available by inquiry.</p>
+      <InquiryLinks name={piece.name} />
+    </article>
+  );
+}
+
 function CoasterResult({ piece }: { piece: (typeof COASTER_CATALOG)[number] }) {
+  if (piece.imageReviewHold) return <CoasterPhotoHold piece={piece} />;
   return (
     <figure className="m-0 min-w-0 self-start h-fit border border-line bg-ground p-3 shadow-print">
       {isArtworkPreview(piece) ? <CoasterSceneImage piece={piece} /> : <GalleryPhotograph {...piece} />}
