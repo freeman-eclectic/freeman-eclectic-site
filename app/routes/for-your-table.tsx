@@ -761,7 +761,7 @@ export default function ForYourTable() {
                   <div className="mt-6 grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-8 xl:grid-cols-3 xl:gap-10">
                     {shelf.pieces.map((piece, j) =>
                       isArtworkPreview(piece) ? (
-                        <div key={piece.src} className="border border-line/40 bg-slate-plate p-4">
+                        <div key={piece.src} className="self-start h-fit border border-line/40 bg-slate-plate p-4">
                           <span className="mb-3 inline-block border border-line/40 px-3 py-1 text-xs font-semibold text-cream-dim">Digital cabin-scene preview — not a finished-product photograph</span>
                           <CoasterSceneImage piece={piece} />
                           <p className="mt-3 font-semibold text-ground">{piece.name}</p>
@@ -909,7 +909,7 @@ function InquiryLinks({ name, dark = false }: { name: string; dark?: boolean }) 
 
 function CoasterResult({ piece }: { piece: (typeof COASTER_CATALOG)[number] }) {
   return (
-    <figure className="m-0 min-w-0 border border-line bg-ground p-3 shadow-print">
+    <figure className="m-0 min-w-0 self-start h-fit border border-line bg-ground p-3 shadow-print">
       {isArtworkPreview(piece) ? <CoasterSceneImage piece={piece} /> : <GalleryPhotograph {...piece} />}
       <figcaption className="mt-3">
         <span className="block font-semibold text-ink">{piece.name}</span>
@@ -926,7 +926,7 @@ function PieceTile({ piece, index }: { piece: PieceSpec; index: number }) {
   return (
     <figure
       style={{ "--rot": `${TILTS[index % TILTS.length]}deg` } as CSSProperties}
-      className="m-0 rotate-[var(--rot)] bg-ground p-2.5 shadow-print"
+      className="m-0 self-start h-fit rotate-[var(--rot)] bg-ground p-2.5 shadow-print"
     >
       <GalleryPhotograph src={src} alt={alt} w={w} h={h} />
       <figcaption className="pt-2 font-serif text-[13.5px] italic leading-[1.35] text-ink-soft">

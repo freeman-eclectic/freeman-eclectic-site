@@ -43,7 +43,7 @@ export function Print({ spec, className = "" }: { spec: PrintSpec; className?: s
     <figure
       style={vars}
       className={[
-        "bg-ground p-2.5 shadow-print m-0",
+        "bg-ground p-2.5 shadow-print m-0 self-start h-fit",
         // base: in flow, centred, tilt damped so a stack does not look drunk
         "relative w-full max-w-[calc(var(--w)*1px)] mx-auto rotate-[calc(var(--rot)*0.45)]",
         // md: still in flow, the grid places it

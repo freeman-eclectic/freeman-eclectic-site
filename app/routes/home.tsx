@@ -80,6 +80,10 @@ export default function Home() {
                 {EMAIL}
               </a>
             </p>
+            <div className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-1">
+              <TextLink href="/about#core-principles" tone="khaki">Our core principles</TextLink>
+              <TextLink href="https://g.page/r/Ceqm_ECuFSqdEAE/review" tone="khaki">Leave a Google review</TextLink>
+            </div>
             </div>
             <figure className="m-0 bg-ground p-3 text-ink shadow-print">
               <GalleryPhotograph {...heroPrints[1]} eager />
@@ -93,6 +97,23 @@ export default function Home() {
             <Print key={s.src} spec={s} className="xl:static! xl:w-full! xl:max-w-none! xl:rotate-0!" />
           ))}
         </div>
+      </Band>
+
+      {/* Our company values, visible without navigating away from the homepage. */}
+      <Band h={330} className="py-10 xl:h-auto! xl:px-14 xl:py-10">
+        <section aria-labelledby="home-core-principles" className="bg-ground p-6 text-ink shadow-print sm:p-8">
+          <Eyebrow tone="amber" className="mb-3">Freeman Eclectic</Eyebrow>
+          <h2 id="home-core-principles" className="scroll-mt-20 font-serif text-3xl italic">Our five core principles.</h2>
+          <ul className="mt-5 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-5">
+            {["Quality before shortcuts", "Distinctive, not disposable", "Made to connect people", "Rooted in place and shared values", "Crafted with intention"].map((principle) => (
+              <li key={principle} className="border-t border-line pt-3 font-serif text-lg">{principle}</li>
+            ))}
+          </ul>
+          <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-1">
+            <TextLink href="/about#core-principles">More about our standards</TextLink>
+            <TextLink href="https://g.page/r/Ceqm_ECuFSqdEAE/review">Leave a Google review</TextLink>
+          </div>
+        </section>
       </Band>
 
       {/* 3 · the two audiences: business on slate and larger, table on ash */}

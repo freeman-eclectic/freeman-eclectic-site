@@ -180,7 +180,7 @@ export default function About() {
       <Band h={435} className="py-12 xl:h-auto! xl:px-14 xl:py-12">
         <section aria-labelledby="core-principles" className="bg-ground p-7 text-ink shadow-print sm:p-10">
           <Eyebrow tone="amber" className="mb-4">What guides our work</Eyebrow>
-          <h2 id="core-principles" className="font-serif text-3xl italic">Our five core principles.</h2>
+          <h2 id="core-principles" className="scroll-mt-20 font-serif text-3xl italic">Our five core principles.</h2>
           <ul className="mt-6 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
             {["Quality before shortcuts", "Distinctive, not disposable", "Made to connect people", "Rooted in place and shared values", "Crafted with intention"].map((principle) => (
               <li key={principle} className="border-t border-line pt-3 font-serif text-xl">{principle}</li>

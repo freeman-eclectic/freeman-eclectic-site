@@ -9,7 +9,7 @@ import { EMAIL, plainMail } from "~/lib/mail";
 export function Footer() {
   return (
     <footer className="relative border-t border-[rgb(246_241_232/0.14)]">
-      <div className="mx-auto flex max-w-canvas flex-col items-start gap-6 px-6 py-10 md:px-10 xl:h-[150px] xl:flex-row xl:items-center xl:justify-between xl:gap-10 xl:px-16 xl:py-0">
+      <div className="mx-auto flex max-w-canvas flex-col items-start gap-6 px-6 py-10 md:px-10 xl:min-h-[150px] xl:flex-row xl:flex-wrap xl:items-center xl:justify-between xl:gap-6 xl:px-16 xl:py-6">
         <div className="on-wood flex items-center gap-3 text-ground">
           <Wordmark size={32} tone="cream" />
           <span className="font-serif text-base uppercase tracking-[0.14em]">Freeman</span>
@@ -33,6 +33,12 @@ export function Footer() {
             className="flex min-h-11 items-center text-cream-dim hover:text-tan"
           >
             Facebook
+          </a>
+          <a href="/about#core-principles" className="flex min-h-11 items-center text-cream-dim hover:text-tan">
+            Core principles
+          </a>
+          <a href="https://g.page/r/Ceqm_ECuFSqdEAE/review" className="flex min-h-11 items-center text-cream-dim hover:text-tan">
+            Leave a Google review
           </a>
           <span className="text-[#a69c8c]">Twin Cities, MN</span>
         </div>

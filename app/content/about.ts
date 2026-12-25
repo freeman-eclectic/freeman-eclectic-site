@@ -51,9 +51,10 @@ export const pairingPrints: PrintSpec[] = [
 ];
 
 export const materialsPrints: PrintSpec[] = [
-  { src: "/img/starry-north-shore-slate-coaster-img_5286.webp", w: 140, h: 300, l: 86.39, t: 4.07, rot: -2.3, z: 1,
+  { src: "/img/starry-north-shore-slate-coaster-img_5286.webp", w: 140, h: 140, l: 86.39, t: 4.07, rot: -2.3, z: 1,
     minor: true,
-    alt: "A slate coaster engraved with a starry sky over the North Shore" },
+    alt: "Ely Stars Over the Bay engraved on a Freeman Eclectic slate coaster in a cabin setting",
+    caption: "Ely Stars Over the Bay · Actual Engraved Coaster." },
   { src: "/img/lake-life-is-superior-stemless-glass-img_5344.webp", w: 230, h: 170, l: 6.67, t: 63.7, rot: 1.8, z: 1,
     alt: "A stemless glass engraved “Lake life is Superior”",
     caption: "“Lake life is Superior”, engraved on a stemless glass." },
