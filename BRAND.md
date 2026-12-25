@@ -21,8 +21,8 @@ responsibility for design, material choice, fit, finish, and quality.
 
 ## What It Makes
 
-- **Family games and shared activities** — cribbage boards, Farkle, Wahoo, Mancala, Coin Drop,
-  License Plate Hunt, and other hardwood games built to be taught to a child or grandchild and kept.
+- **Family games and shared activities** — cribbage boards, Farkle, Carbles / Wahoo, Coin Drop, Horse Race,
+  and other wooden games built to be taught to a child or grandchild and kept.
 - **Minnesota and outdoor pieces** — cabins, lakes, the North Shore, Boundary Waters, wildlife,
   lighthouses, local history and communities.
 - **Coffee and conversation items** — engraved slate coasters and drinkware, lighthearted humor.

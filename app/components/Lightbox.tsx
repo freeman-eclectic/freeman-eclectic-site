@@ -66,11 +66,13 @@ export function GalleryPhotograph({
   alt,
   w,
   h,
+  eager = false,
 }: {
   src: string;
   alt: string;
   w: number;
   h: number;
+  eager?: boolean;
 }) {
   const openAtSrc = useContext(GalleryContext);
   const image = (
@@ -79,7 +81,8 @@ export function GalleryPhotograph({
       alt={alt}
       width={w}
       height={h}
-      loading="lazy"
+      loading={eager ? "eager" : "lazy"}
+      fetchPriority={eager ? "high" : undefined}
       decoding="async"
       className="block h-auto w-full object-cover object-[50%_62%]"
       style={{ aspectRatio: `auto ${w} / ${h}` }}

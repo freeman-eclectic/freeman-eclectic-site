@@ -4,6 +4,7 @@ import { Band, Bench } from "~/components/Bench";
 import { Footer } from "~/components/Footer";
 import { AshPlate, Btn, Eyebrow, SlatePlate } from "~/components/Plate";
 import { CatRow, MaterialsStrip, OrderSteps, TextLink } from "~/components/Bits";
+import { GalleryPhotograph } from "~/components/Lightbox";
 import { Print } from "~/components/Print";
 import {
   BANDS,
@@ -34,7 +35,8 @@ const flow = "flex flex-col gap-10 md:grid md:grid-cols-2 md:gap-8 xl:block";
 const full = "md:col-span-2";
 
 const photographsInPageOrder = [
-  ...heroPrints,
+  heroPrints[1],
+  ...heroPrints.filter((_, i) => i !== 1),
   ...audiencePrints,
   ...pairingPrints,
   ...placePrints,
@@ -48,12 +50,13 @@ export default function Home() {
 
       {/* 2 · the tagline, on the largest slate plate */}
       <Band h={BANDS.hero} className="py-12 xl:h-auto! xl:py-12">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-3 xl:gap-10">
-          <SlatePlate l={20.28} t={330} w={856} rot={-0.5} z={3} className="md:col-span-2 xl:static! xl:col-span-3 xl:w-full! xl:max-w-none! xl:rotate-0! xl:px-12 xl:py-10">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-4 xl:gap-10">
+          <SlatePlate l={20.28} t={330} w={856} rot={-0.5} z={3} className="md:col-span-2 xl:static! xl:col-span-4 xl:w-full! xl:max-w-none! xl:rotate-0! xl:px-12 xl:py-10">
+            <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
+            <div>
             <Eyebrow className="mb-6">Games &middot; Gifts &middot; Custom work</Eyebrow>
-            <h1 className="engrave m-0 font-serif text-[clamp(2rem,6.2vw,76px)] font-light leading-[1.04] text-ground text-pretty">
+            <h1 className="engrave m-0 font-serif text-[clamp(2rem,5.3vw,60px)] font-light leading-[1.04] text-ground text-pretty">
               Crafted to bring{" "}
-              <br className="hidden md:inline" />
               people together.
             </h1>
             <p className="mt-7 max-w-[620px] text-[19px] leading-[1.62] text-cream-dim">
@@ -61,7 +64,10 @@ export default function Home() {
               on them. Made in a small Minnesota shop for the table you gather around.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
-              <Btn href="/contact#custom-work" variant="amber">
+              <Btn href="/for-your-table" variant="amber">
+                Browse products
+              </Btn>
+              <Btn href="/contact#custom-work" variant="cream">
                 Request a quote
               </Btn>
               <Btn href="/for-business#wholesale" variant="cream">
@@ -74,8 +80,16 @@ export default function Home() {
                 {EMAIL}
               </a>
             </p>
+            </div>
+            <figure className="m-0 bg-ground p-3 text-ink shadow-print">
+              <GalleryPhotograph {...heroPrints[1]} eager />
+              <figcaption className="px-2 pt-3 pb-1 font-serif text-sm italic leading-snug">
+                Actual finished piece · Black walnut cribbage board with a loon carved in relief.
+              </figcaption>
+            </figure>
+            </div>
           </SlatePlate>
-          {heroPrints.map((s) => (
+          {heroPrints.filter((_, i) => i !== 1).map((s) => (
             <Print key={s.src} spec={s} className="xl:static! xl:w-full! xl:max-w-none! xl:rotate-0!" />
           ))}
         </div>
@@ -102,7 +116,7 @@ export default function Home() {
             </div>
             <div className="mt-6">
               <TextLink href="/for-business" tone="khaki">
-                See business work
+                See completed business work
               </TextLink>
             </div>
           </SlatePlate>
@@ -115,7 +129,7 @@ export default function Home() {
               Sit down and play.
             </h2>
             <p className="mt-4 text-base leading-[1.6] text-ink-soft">
-              Round cribbage boards with 3D carving, Farkle, Wahoo, Mancala and Coin Drop.
+              Coin Drop, Carbles / Wahoo, Farkle and round cribbage boards with detailed 3D relief carving.
               Our portable maple Horse Race Game (Scratch) measures just 10 × 6 inches and has
               built-in storage on the back for its cards, dice and metal pegs. It is easy to
               bring along for game night or a cabin getaway.
@@ -128,7 +142,7 @@ export default function Home() {
               ))}
             </div>
             <div className="mt-5">
-              <TextLink href="/for-your-table">See the games</TextLink>
+              <TextLink href="/for-your-table">Browse games, coasters and openers</TextLink>
             </div>
           </AshPlate>
 

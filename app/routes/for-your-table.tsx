@@ -42,6 +42,14 @@ const full = "md:col-span-2";
 /** Expandable catalog groups: each new game or coaster design belongs in one shelf. */
 const GAME_TYPES = [
   {
+    name: "Coin Drop",
+    description: "A compact wooden dice game for family game night or a cabin getaway.",
+    hero: "/img/wooden-coin-drop-game-set-img_4042.webp",
+    pieces: [
+      { name: "Coin Drop", src: "/img/wooden-coin-drop-game-set-img_4042.webp", w: 230, h: 190, alt: "Wooden Coin Drop game", caption: "Coin Drop. A crafted tabletop game." },
+    ],
+  },
+  {
     name: "Cribbage boards",
     description: "A Freeman Eclectic signature piece: detailed carved boards in a variety of hardwood designs.",
     hero: "/img/black-walnut-loon-cribbage-board-img_2837.webp",
@@ -73,6 +81,14 @@ const GAME_TYPES = [
     ],
   },
   {
+    name: "Card holders",
+    description: "Keep your playing cards upright and your hands free during game night.",
+    hero: "/img/wooden-playing-card-holder-img_4040.webp",
+    pieces: [
+      { name: "Wooden playing card holder", src: "/img/wooden-playing-card-holder-img_4040.webp", w: 240, h: 176, alt: "A wooden playing card holder with playing cards standing upright", caption: "Actual wooden playing card holder." },
+    ],
+  },
+  {
     name: "Sticks",
     description: "Our handcrafted wooden contract tile game.",
     hero: "/img/sticks-wooden-contract-tile-game-set-img_3877.webp",
@@ -84,15 +100,6 @@ const GAME_TYPES = [
     hero: "/img/frustration-rummy-scoring-board-set-img_3875.webp",
     pieces: [
       { name: "Frustration Rummy scoring boards", src: "/img/frustration-rummy-scoring-board-set-img_3875.webp", w: 230, h: 190, alt: "Wooden Frustration Rummy scoring board set", caption: "Frustration Rummy. Wooden scoring boards." },
-    ],
-  },
-  {
-    name: "Other games",
-    description: "Coin Drop, Mancala, road-trip favorites and new games.",
-    hero: "/img/wooden-coin-drop-game-set-img_4042.webp",
-    pieces: [
-      { name: "Coin Drop", src: "/img/wooden-coin-drop-game-set-img_4042.webp", w: 230, h: 190, alt: "Wooden Coin Drop game", caption: "Coin Drop. A handcrafted tabletop game." },
-      ...PIECES.filter((piece) => /dots and boxes|Road Trip Find/i.test(piece.name)),
     ],
   },
 ] satisfies { name: string; description: string; hero: string | null; pieces: PieceSpec[] }[];
@@ -112,7 +119,6 @@ const COASTER_THEMES = [
   "Other coaster designs",
 ] as const;
 
-const gamePieces = PIECES.filter((piece) => !/coaster/i.test(piece.name));
 /** Reference-only photographs: keep archived for exact original-PNG matching before listing.\n * Do not display these 24 photo-derived entries as orderable designs without verified production filenames.\n * Additional already-staged coaster scenes, labeled by their source photo reference.
  * Production PNG basenames are deliberately NOT inferred from photography filenames.
  */
@@ -351,10 +357,10 @@ const customPetPhotograph = {
 const photographsInPageOrder = [
   ...openingPrints,
   ...gamesPrints,
+  ...GAME_TYPES.flatMap((game) => game.pieces).filter((piece) => !PIECES.some((existing) => existing.src === piece.src)),
   ...giftsPrints,
-  ...PIECES,
+  ...PIECES.filter((piece) => !/dots and boxes|road trip|mancala|license plate/i.test(piece.name)),
   ...COASTER_CATALOG,
-  ...ADDITIONAL_COASTER_PHOTOS.filter((photo) => !COASTER_CATALOG.some((piece) => piece.src === photo.src)),
   customPetPhotograph,
   ...personalisationPrints,
   ...askPrints,
@@ -374,7 +380,17 @@ function CoasterSceneImage({ piece }: { piece: {src: string; name: string} }) {
 
 export default function ForYourTable() {
   const [selectedCoasterTheme, setSelectedCoasterTheme] = useState<string>(coasterShelves[0]?.name ?? "Other coaster designs");
-  const [selectedGameType, setSelectedGameType] = useState<string>("Cribbage boards");
+  const [selectedGameType, setSelectedGameType] = useState<string>("Coin Drop");
+  const [coasterQuery, setCoasterQuery] = useState("");
+  const [showAllResults, setShowAllResults] = useState(false);
+  const normalize = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const queryWords = normalize(coasterQuery).split(" ").filter(Boolean);
+  const matchingCoasters = COASTER_CATALOG.filter((piece) => {
+    const searchText = normalize([piece.name, piece.theme, piece.productionFilename].join(" "));
+    return queryWords.every((word) => searchText.includes(word));
+  });
+  const searching = queryWords.length > 0;
+  const visibleResults = showAllResults ? matchingCoasters : matchingCoasters.slice(0, 24);
   return (
     <Bench photographs={photographsInPageOrder}>
       <AshStrip />
@@ -391,12 +407,12 @@ export default function ForYourTable() {
             </h1>
             <p className="mt-[22px] max-w-[680px] text-[17.5px] leading-[1.6] text-ink-soft">
               You teach a kid cribbage on a Saturday and argue over the score for years. We build
-              games for that: cribbage, Farkle, Wahoo, Mancala, Coin Drop, the horse racing game,
-              and the License Plate Hunt for the drive up north.
+              games for that: Coin Drop, Carbles / Wahoo, Farkle, Horse Race, and premium
+              relief-carved cribbage boards.
             </p>
-            <nav aria-label="Explore handmade collections" className="mt-5 flex flex-wrap gap-3">
+            <nav aria-label="Explore crafted collections" className="mt-5 flex flex-wrap gap-3">
               <a href="#table-games" className="border border-ink px-4 py-2 text-sm font-semibold text-ink hover:bg-ground">Games</a>
-              <a href="#table-coasters" className="border border-ink px-4 py-2 text-sm font-semibold text-ink hover:bg-ground">Slate coasters</a>
+              <a href="#coaster-theme-browser" className="border border-ink px-4 py-2 text-sm font-semibold text-ink hover:bg-ground">Slate coasters</a>
               <a href="#table-bottle-openers" className="border border-amber-deep bg-amber-deep px-4 py-2 text-sm font-semibold text-white hover:bg-amber">Scenic bottle openers</a>
             </nav>
             <p className="mt-3 flex flex-wrap items-center gap-x-3 text-[15px] text-ink-soft">
@@ -418,17 +434,36 @@ export default function ForYourTable() {
         <section id="coaster-theme-browser" aria-labelledby="coaster-theme-browser-title" className="scroll-mt-12 bg-ground-deep p-5 text-ink sm:p-8 xl:mx-14">
           <Eyebrow tone="amber" className="mb-3">Freeman Eclectic slate coasters</Eyebrow>
           <h2 id="coaster-theme-browser-title" className="font-serif text-[clamp(1.75rem,3.6vw,44px)] font-light italic leading-tight">
-            Shop coasters by theme
+            Find your favorite slate coaster
           </h2>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft sm:text-base">
-            Tap a collection to see currently listed designs. The full collection is being added as original production names and images are checked.
+            Browse {COASTER_CATALOG.length} listed designs by theme, or search by name, subject or location.
           </p>
+          <div className="mt-5 max-w-2xl">
+            <label htmlFor="coaster-search" className="block text-sm font-semibold">Search coaster designs</label>
+            <p className="mt-1 text-xs text-ink-soft">Use the design name and quantity when you submit an inquiry.</p>
+            <div className="mt-2 flex flex-wrap gap-2">
+              <input id="coaster-search" type="search" value={coasterQuery} onChange={(event) => { setCoasterQuery(event.target.value); setShowAllResults(false); }} placeholder="Try loon, Split Rock, coffee or cabin" className="min-w-0 flex-1 border border-line bg-ground px-4 py-3 text-base text-ink focus-visible:outline-2 focus-visible:outline-amber" />
+              {coasterQuery && <button type="button" onClick={() => { setCoasterQuery(""); setShowAllResults(false); }} className="border border-line px-4 py-2 text-sm font-semibold hover:border-amber">Clear</button>}
+            </div>
+          </div>
+          {searching && (
+            <section aria-label="Coaster search results" className="mt-6">
+              <p role="status" className="text-sm text-ink-soft">{matchingCoasters.length} {matchingCoasters.length === 1 ? "design found" : "designs found"}{matchingCoasters.length > visibleResults.length ? ` · Showing ${visibleResults.length}` : ""}</p>
+              {matchingCoasters.length === 0 ? <p className="mt-3">Try a different word, or <TextLink href={CONTACT_FORM_URL}>ask about a custom coaster</TextLink>.</p> : (
+                <div className="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
+                  {visibleResults.map((piece) => <CoasterResult key={piece.src} piece={piece} />)}
+                </div>
+              )}
+              {matchingCoasters.length > visibleResults.length && <button type="button" className="mt-5 border border-ink px-4 py-3 text-sm font-semibold" onClick={() => setShowAllResults(true)}>Show all {matchingCoasters.length} results</button>}
+            </section>
+          )}
           <nav aria-label="Shop coaster themes" className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-5 xl:gap-4">
             {coasterShelves.map((shelf) => (
               <a
                 key={shelf.name}
                 href="#selected-coaster-theme"
-                onClick={() => setSelectedCoasterTheme(shelf.name)}
+                onClick={() => { setSelectedCoasterTheme(shelf.name); setCoasterQuery(""); }}
                 aria-label={`See ${shelf.pieces.length} coaster designs in ${shelf.name}`}
                 className="group block min-w-0 overflow-hidden border border-line bg-ground shadow-print transition-colors hover:border-amber focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber"
               >
@@ -535,6 +570,7 @@ export default function ForYourTable() {
                           >
                             Ask about this design
                           </a>
+                          <div className="mt-1"><TextLink href={CONTACT_FORM_URL}>Inquiry form</TextLink></div>
                         </li>
                       ))}
                     </ul>
@@ -559,8 +595,8 @@ export default function ForYourTable() {
             <p className="m-0 text-base leading-[1.6] text-ink-soft">
               Cribbage boards for two players or four, so nobody at the table sits out. The round
               ones have the peg holes drilled around the rim and a loon, a cabin, or a ship carved
-              in 3D at the center. We also make Farkle trays with the scoring table
-              engraved in and wooden Snakes and Ladders boards.
+              in 3D at the center. Browse our compact Coin Drop, Farkle trays with engraved scoring,
+              Carbles / Wahoo and Horse Race games.
             </p>
             <div className="mt-4.5">
               <TextLink href="/contact#product-inquiries">Ask about a game</TextLink>
@@ -730,6 +766,7 @@ export default function ForYourTable() {
                           <CoasterSceneImage piece={piece} />
                           <p className="mt-3 font-semibold text-ground">{piece.name}</p>
                           <p className="mt-1 text-sm text-cream-dim">Engraving design available to request</p>
+                          <InquiryLinks name={piece.name} dark />
                         </div>
                       ) : (
                         <PieceTile key={piece.src} piece={piece} index={j} />
@@ -861,6 +898,29 @@ const TILTS = [-1.4, 0.8, -0.5];
  * One piece in the grid: the same print anatomy as the scatter, but filling a
  * grid column instead of being placed by coordinate, plus the quiet ask link.
  */
+function InquiryLinks({ name, dark = false }: { name: string; dark?: boolean }) {
+  return (
+    <div className="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+      <TextLink href={productMailFor(name)} tone={dark ? "khaki" : "amber"}>Email inquiry</TextLink>
+      <TextLink href={CONTACT_FORM_URL} tone={dark ? "khaki" : "amber"}>Inquiry form</TextLink>
+    </div>
+  );
+}
+
+function CoasterResult({ piece }: { piece: (typeof COASTER_CATALOG)[number] }) {
+  return (
+    <figure className="m-0 min-w-0 border border-line bg-ground p-3 shadow-print">
+      {isArtworkPreview(piece) ? <CoasterSceneImage piece={piece} /> : <GalleryPhotograph {...piece} />}
+      <figcaption className="mt-3">
+        <span className="block font-semibold text-ink">{piece.name}</span>
+        <span className="mt-1 block text-xs text-ink-soft">{piece.theme} · {isArtworkPreview(piece) ? "Digital design preview" : piece.caption.includes("Digital Slate Preview") ? "Digital slate preview" : "See image caption"}</span>
+        {!isArtworkPreview(piece) && <span className="mt-1 block text-xs text-ink-soft">{piece.caption}</span>}
+      </figcaption>
+      <InquiryLinks name={piece.name} />
+    </figure>
+  );
+}
+
 function PieceTile({ piece, index }: { piece: PieceSpec; index: number }) {
   const { name, src, alt, caption, w, h } = piece;
   return (
@@ -872,7 +932,7 @@ function PieceTile({ piece, index }: { piece: PieceSpec; index: number }) {
       <figcaption className="pt-2 font-serif text-[13.5px] italic leading-[1.35] text-ink-soft">
         {caption}
       </figcaption>
-      <TextLink href={productMailFor(name)}>Ask about this piece</TextLink>
+      <InquiryLinks name={name} />
     </figure>
   );
 }

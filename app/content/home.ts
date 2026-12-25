@@ -87,7 +87,7 @@ export const BUSINESS_CATEGORIES = [
 ];
 
 export const TABLE_CATEGORIES = [
-  "Handcrafted cribbage boards & tabletop games",
+  "Crafted cribbage boards & tabletop games",
   "Slate coasters organized by design theme",
   "Scenic stainless-steel bottle openers",
   "Personalized gifts & custom engraving",

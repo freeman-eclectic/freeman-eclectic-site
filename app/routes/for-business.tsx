@@ -271,17 +271,20 @@ export default function ForBusiness() {
               Minnesota-made pieces for your shop.
             </h2>
             <p className="m-0 max-w-3xl text-base leading-[1.6] text-cream-dim">
-              Ask about North Shore and Northwoods slate coasters, handcrafted wooden games,
-              and premium cribbage boards. For slate, we can also engrave a batch with your
-              town or shop name.
+              Start with an assortment of North Shore, lake and wildlife slate coasters, scenic stainless-steel
+              bottle openers, Coin Drop, Farkle and select premium cribbage boards. For slate,
+              we can also engrave a batch with your town or shop name.
             </p>
             <p className="mt-4 max-w-3xl text-base leading-[1.6] text-cream-dim">
-              Tell us your shop name, location, and which products you&rsquo;re interested in.
-              We&rsquo;ll reply with current options, wholesale pricing, and lead times.
+              Tell us your shop name, location, and what your customers enjoy. We can discuss a small,
+              location-specific starting assortment and replenishment based on what sells.
+              Ask about wholesale or consignment, current pricing, lead times, and shipping or delivery.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <Btn href={retailerMail} variant="amber">Email a retailer inquiry</Btn>
               <TextLink href={CONTACT_FORM_URL} tone="khaki">Use the inquiry form instead</TextLink>
+              <TextLink href="/for-your-table#coaster-theme-browser" tone="khaki">Browse coaster collections</TextLink>
+              <TextLink href="/for-your-table#table-bottle-openers" tone="khaki">Browse scenic openers</TextLink>
             </div>
           </SlatePlate>
           {wholesalePrints.map((s) => (

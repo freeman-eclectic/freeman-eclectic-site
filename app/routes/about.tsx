@@ -176,6 +176,24 @@ export default function About() {
         </div>
       </Band>
 
+      {/* The shop's five core principles, in the same visual language as the rest of the site. */}
+      <Band h={435} className="py-12 xl:h-auto! xl:px-14 xl:py-12">
+        <section aria-labelledby="core-principles" className="bg-ground p-7 text-ink shadow-print sm:p-10">
+          <Eyebrow tone="amber" className="mb-4">What guides our work</Eyebrow>
+          <h2 id="core-principles" className="font-serif text-3xl italic">Our five core principles.</h2>
+          <ul className="mt-6 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
+            {["Quality before shortcuts", "Distinctive, not disposable", "Made to connect people", "Rooted in place and shared values", "Crafted with intention"].map((principle) => (
+              <li key={principle} className="border-t border-line pt-3 font-serif text-xl">{principle}</li>
+            ))}
+          </ul>
+          <p className="mt-7 max-w-2xl text-ink-soft">We want each piece to earn a place in your home and give friends and families a reason to gather.</p>
+          <div className="mt-5 flex flex-wrap items-center gap-4">
+            <TextLink href="/for-business">See examples of our work</TextLink>
+            <TextLink href="https://g.page/r/Ceqm_ECuFSqdEAE/review">Leave a Google review</TextLink>
+          </div>
+        </section>
+      </Band>
+
       {/* 6 · rooted in place */}
       <Band h={BANDS.place} className="py-12 xl:py-0">
         <div className={flow}>

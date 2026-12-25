@@ -119,7 +119,7 @@ export default function Contact() {
             </h2>
             <p className="mt-0 mb-[22px] text-base leading-[1.6] text-ink-soft">
               A cribbage board, a Farkle set, a set of coasters, or something you saw here with a
-              different name on it. Write and ask.
+              different name on it. Include the design or product name, quantity and when you need it.
             </p>
             <Eyebrow tone="brass" className="mb-3 text-[11px]">
               Tell us
@@ -134,7 +134,8 @@ export default function Contact() {
                 />
               ))}
             </div>
-            <div className="mt-[22px]">
+            <div className="mt-[22px] flex flex-wrap gap-x-5 gap-y-3">
+              <TextLink href={CONTACT_FORM_URL}>Open the inquiry form</TextLink>
               <TextLink href={productMail}>Email a product inquiry</TextLink>
             </div>
           </AshPlate>
