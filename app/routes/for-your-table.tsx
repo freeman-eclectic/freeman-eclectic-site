@@ -1,4 +1,6 @@
-import { useState, type CSSProperties } from "react";
+import { siteMeta } from "~/lib/siteMeta";
+import { useEffect, useState, type CSSProperties } from "react";
+import { useSearchParams } from "react-router";
 import type { Route } from "./+types/for-your-table";
 import { AshStrip } from "~/components/AshStrip";
 import { Band, Bench } from "~/components/Bench";
@@ -24,15 +26,13 @@ import { COASTER_CATALOG } from "~/content/coasterCatalog";
 import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Handmade Cribbage Boards, Games & Slate Coasters | Freeman Eclectic" },
-    {
-      name: "description",
-      content:
-        "Browse Minnesota-made cribbage boards, wooden tabletop games, engraved slate coasters, and scenic bottle openers. Ask about a design or a custom piece.",
-    },
-    { tagName: "link", rel: "canonical", href: "https://freeman-eclectic.com/for-your-table/" },
-  ];
+  return siteMeta({
+    title: "Minnesota Slate Coasters, Wooden Games & Carved Cribbage Boards | Freeman Eclectic",
+    description: "Browse Minnesota and Northwoods slate coaster designs, scenic stainless-steel bottle openers, Coin Drop, Farkle, Horse Race and custom hardwood cribbage boards.",
+    path: "/for-your-table/",
+    image: "/img/social-coin-drop.jpg",
+    imageAlt: "Finished Freeman Eclectic wooden Coin Drop family game",
+  });
 }
 
 /** Below xl a band is ordinary flow; the wrapper only grids the prints there. */
@@ -383,6 +383,14 @@ export default function ForYourTable() {
   const [selectedGameType, setSelectedGameType] = useState<string>("Coin Drop");
   const [coasterQuery, setCoasterQuery] = useState("");
   const [showAllResults, setShowAllResults] = useState(false);
+  const [searchParams] = useSearchParams();
+  const linkedDesign = searchParams.get("design");
+  useEffect(() => {
+    if (linkedDesign) {
+      setCoasterQuery(linkedDesign);
+      setShowAllResults(false);
+    }
+  }, [linkedDesign]);
   const normalize = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   const queryWords = normalize(coasterQuery).split(" ").filter(Boolean);
   const matchingCoasters = COASTER_CATALOG.filter((piece) => {
@@ -498,6 +506,16 @@ export default function ForYourTable() {
             </a>
           </nav>
           <p className="mt-5 text-center text-xs text-ink-soft">All designs are available by inquiry. Each coaster is labeled by image type.</p>
+          <details className="mt-5 border border-line bg-ground p-4">
+            <summary className="cursor-pointer font-semibold text-ink">Browse all {COASTER_CATALOG.length} coaster design names</summary>
+            <ul className="mt-4 grid list-none gap-2 p-0 text-sm sm:grid-cols-2 lg:grid-cols-3">
+              {COASTER_CATALOG.map((piece) => (
+                <li key={piece.src}>
+                  <a href={coasterDesignLink(piece.name)} className="text-amber-deep underline underline-offset-2">{piece.name}</a>
+                </li>
+              ))}
+            </ul>
+          </details>
         </section>
       </Band>
 
@@ -909,6 +927,10 @@ function InquiryLinks({ name, dark = false }: { name: string; dark?: boolean }) 
   );
 }
 
+function coasterDesignLink(name: string) {
+  return `/for-your-table/?design=${encodeURIComponent(name)}#coaster-theme-browser`;
+}
+
 function CoasterPhotoHold({ piece }: { piece: (typeof COASTER_CATALOG)[number] }) {
   return (
     <article className="self-start border border-line bg-ground p-6 text-ink shadow-print">
@@ -931,6 +953,7 @@ function CoasterResult({ piece }: { piece: (typeof COASTER_CATALOG)[number] }) {
         {!isArtworkPreview(piece) && <span className="mt-1 block text-xs text-ink-soft">{piece.caption}</span>}
       </figcaption>
       <InquiryLinks name={piece.name} />
+      <div className="mt-1"><TextLink href={coasterDesignLink(piece.name)}>Link to this design</TextLink></div>
     </figure>
   );
 }

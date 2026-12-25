@@ -1,3 +1,4 @@
+import { siteMeta } from "~/lib/siteMeta";
 import type { Route } from "./+types/contact";
 import { AshStrip } from "~/components/AshStrip";
 import { Band, Bench } from "~/components/Bench";
@@ -22,15 +23,13 @@ import { EMAIL, customMail, plainMail, productMail } from "~/lib/mail";
 import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Product, Custom Order & Retail Inquiries | Freeman Eclectic" },
-    {
-      name: "description",
-      content:
-        "Ask about a finished product, request a custom quote, or inquire about carrying Freeman Eclectic’s Minnesota-made products in your store.",
-    },
-    { tagName: "link", rel: "canonical", href: "https://freeman-eclectic.com/contact/" },
-  ];
+  return siteMeta({
+    title: "Product, Custom Engraving & Retail Inquiries | Freeman Eclectic Minnesota",
+    description: "Ask about an engraved slate coaster, carved cribbage board, custom gift, corporate order, or carrying Freeman Eclectic Minnesota-made products in your store.",
+    path: "/contact/",
+    image: "/img/social-walnut-loon-cribbage.jpg",
+    imageAlt: "Finished carved black walnut loon cribbage board",
+  });
 }
 
 /** Below xl a band is ordinary flow; the wrapper only grids the prints there. */

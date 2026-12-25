@@ -1,3 +1,4 @@
+import { siteMeta } from "~/lib/siteMeta";
 import type { Route } from "./+types/about";
 import { AshStrip } from "~/components/AshStrip";
 import { Band, Bench } from "~/components/Bench";
@@ -22,15 +23,13 @@ import { EMAIL, plainMail } from "~/lib/mail";
 import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "About Our Minnesota Woodworking & Engraving Shop | Freeman Eclectic" },
-    {
-      name: "description",
-      content:
-        "Meet the small Minnesota shop making hardwood games, carved cribbage boards, and engraved gifts in wood, slate, glass, metal, and acrylic.",
-    },
-    { tagName: "link", rel: "canonical", href: "https://freeman-eclectic.com/about/" },
-  ];
+  return siteMeta({
+    title: "About Freeman Eclectic | Minnesota Woodworking & Laser Engraving",
+    description: "Meet the Oak Grove, Minnesota shop crafting premium hardwood games, detailed engraving and custom gifts. Discover our five core principles, products and quality standards.",
+    path: "/about/",
+    image: "/img/social-walnut-loon-cribbage.jpg",
+    imageAlt: "Finished carved black walnut loon cribbage board",
+  });
 }
 
 /** Below xl a band is ordinary flow; the wrapper only grids the prints there. */

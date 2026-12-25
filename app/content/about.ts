@@ -79,9 +79,9 @@ export const standardPrints: PrintSpec[] = [
 ];
 
 export const placePrints: PrintSpec[] = [
-  { src: "/img/boundary-waters-northern-lights-slate-cabin-edge.webp", w: 400, h: 400, l: 3.89, t: 4.69, rot: -1.6, z: 1,
-    alt: "Boundary Waters Northern Lights on slate, digital cabin preview",
-    caption: "Boundary Waters Northern Lights · Digital Slate Preview." },
+  { src: "/img/northern-lights-over-pines-approved-preview.webp", w: 400, h: 400, l: 3.89, t: 4.69, rot: -1.6, z: 1,
+    alt: "Northern Lights Over Pines on flat square slate, digital cabin preview",
+    caption: "Northern Lights Over Pines · Digital Slate Preview." },
   { src: "/img/island-lake-slate-coaster-img_5397.webp", w: 300, h: 186, l: 8.33, t: 68.75, rot: 1.9, z: 2,
     alt: "A slate coaster engraved with a pine island on a lake",
     caption: "An island lake, engraved in slate." },

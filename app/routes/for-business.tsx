@@ -1,3 +1,4 @@
+import { siteMeta } from "~/lib/siteMeta";
 import type { Route } from "./+types/for-business";
 import { AshStrip } from "~/components/AshStrip";
 import { Band, Bench } from "~/components/Bench";
@@ -21,15 +22,13 @@ import { EMAIL, plainMail, retailerMail } from "~/lib/mail";
 import { CONTACT_FORM_URL } from "~/lib/contactForm";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Minnesota Wholesale Gifts & Custom Engraving | Freeman Eclectic" },
-    {
-      name: "description",
-      content:
-        "Shop Minnesota-made gifts for your store, or request custom awards, engraved slate coasters, and branded bottle openers from our small shop.",
-    },
-    { tagName: "link", rel: "canonical", href: "https://freeman-eclectic.com/for-business/" },
-  ];
+  return siteMeta({
+    title: "Custom Engraving, Corporate Gifts & Retailer Inquiries | Freeman Eclectic Minnesota",
+    description: "Custom laser engraving, carved awards, Realtor closing gifts and wholesale or consignment inquiries for Minnesota retailers. Ask about a personalized project.",
+    path: "/for-business/",
+    image: "/img/social-golf-cribbage.jpg",
+    imageAlt: "Finished golf-themed walnut cribbage board carved by Freeman Eclectic",
+  });
 }
 
 /** All business content uses a non-overlapping grid so copy never hides merchandise. */

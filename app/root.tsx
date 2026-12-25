@@ -51,6 +51,13 @@ gtag('config', 'G-RBLG6FW2LN');`,
           }}
         />
         <Meta />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            { "@type": "Organization", "@id": "https://freeman-eclectic.com/#organization", name: "Freeman Eclectic", url: "https://freeman-eclectic.com/", logo: "https://freeman-eclectic.com/apple-touch-icon.png", email: "info@freeman-eclectic.com", description: "A Minnesota woodworking and laser engraving shop crafting games, slate coasters, and personalized gifts.", sameAs: ["https://www.instagram.com/eclecticfreeman/", "https://www.facebook.com/p/Freeman-Eclectic-61572489123732/"] },
+            { "@type": "WebSite", "@id": "https://freeman-eclectic.com/#website", name: "Freeman Eclectic", url: "https://freeman-eclectic.com/", publisher: { "@id": "https://freeman-eclectic.com/#organization" } }
+          ]
+        }) }} />
         <Links />
       </head>
       <body>

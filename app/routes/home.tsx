@@ -1,3 +1,4 @@
+import { siteMeta } from "~/lib/siteMeta";
 import type { Route } from "./+types/home";
 import { AshStrip } from "~/components/AshStrip";
 import { Band, Bench } from "~/components/Bench";
@@ -20,15 +21,13 @@ import { CORE_PRINCIPLES } from "~/content/about";
 import { EMAIL, plainMail } from "~/lib/mail";
 
 export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "Freeman Eclectic | Minnesota Handmade Games & Gifts" },
-    {
-      name: "description",
-      content:
-        "Minnesota-made cribbage boards, wooden family games, engraved slate coasters, and personalized gifts. Made in a small shop and shipped nationwide.",
-    },
-    { tagName: "link", rel: "canonical", href: "https://freeman-eclectic.com/" },
-  ];
+  return siteMeta({
+    title: "Freeman Eclectic | Minnesota Crafted Games, Coasters & Custom Gifts",
+    description: "Premium carved cribbage boards, wooden family games, Minnesota slate coasters and personalized gifts. Crafted in Oak Grove, Minnesota; shipped nationwide.",
+    path: "/",
+    image: "/img/social-walnut-loon-cribbage.jpg",
+    imageAlt: "Finished Freeman Eclectic black walnut cribbage board with a loon carved in relief",
+  });
 }
 
 /** Below xl a band is ordinary flow; the wrapper only grids the prints there. */

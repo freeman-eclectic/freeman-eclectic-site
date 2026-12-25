@@ -1160,12 +1160,11 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     "name": "Northern Lights Over Pines",
     "productionFilename": "NORTHERN LIGHTS OVER THE PINES.png",
     "theme": "Lakes & cabins",
-    "src": "/img/aurora-lake-slate-coaster-img_5373.webp",
-    "imageReviewHold": true,
-    "w": 1024,
-    "h": 1024,
-    "alt": "Northern Lights Over Pines engraved on a Freeman Eclectic slate coaster in a cabin setting",
-    "caption": "Northern Lights Over Pines · Actual Engraved Coaster"
+    "src": "/img/northern-lights-over-pines-approved-preview.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Northern Lights Over Pines on flat square slate, owner-approved digital cabin preview",
+    "caption": "Northern Lights Over Pines · Digital Slate Preview"
   },
   {
     "name": "Back on the North Shore Where the WiFi Is Weak",
