@@ -83,6 +83,7 @@ export default function Home() {
             </p>
             <div className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-1">
               <TextLink href="#home-core-principles" tone="khaki">Our core principles</TextLink>
+              <TextLink href="#home-customer-reviews" tone="khaki">Customer reviews</TextLink>
               <TextLink href="https://g.page/r/Ceqm_ECuFSqdEAE/review" tone="khaki">Leave a Google review</TextLink>
             </div>
             </div>
@@ -120,6 +121,45 @@ export default function Home() {
           </ul>
           <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-1">
             <TextLink href="/about#core-principles">More about our standards</TextLink>
+            <TextLink href="https://g.page/r/Ceqm_ECuFSqdEAE/review">Leave a Google review</TextLink>
+          </div>
+        </section>
+      </Band>
+
+      {/* Verified public Google reviews; excerpts are dated and linked to their source. */}
+      <Band h={330} className="py-6 xl:h-auto! xl:px-14 xl:py-6">
+        <section aria-labelledby="home-customer-reviews" className="bg-ground p-6 text-ink shadow-print sm:p-8">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <Eyebrow tone="amber" className="mb-3">Customer feedback</Eyebrow>
+              <h2 id="home-customer-reviews" className="scroll-mt-20 font-serif text-3xl italic">What our customers say.</h2>
+            </div>
+            <div className="sm:text-right">
+              <p className="font-serif text-2xl leading-tight text-ink">
+                <span aria-hidden="true" className="mr-2 text-amber">★★★★★</span>
+                5.0 out of 5
+              </p>
+              <p className="mt-1 text-sm text-ink-soft">33 Google reviews · Verified December 26, 2026</p>
+            </div>
+          </div>
+          <ul className="mt-6 grid list-none gap-5 p-0 md:grid-cols-3">
+            {[
+              { quote: "the process was extremely smooth", name: "Mark C.", project: "Custom bottle openers" },
+              { quote: "well built and no details were skipped", name: "Dan N.", project: "Custom cribbage board" },
+              { quote: "We absolutely LOVE our sign and the beautiful cribbage board you made us!", name: "Google reviewer", project: "Custom sign and cribbage board" },
+            ].map(({ quote, name, project }) => (
+              <li key={project} className="flex flex-col border-t border-line pt-4">
+                <blockquote className="m-0 grow font-serif text-xl leading-snug text-ink">
+                  &ldquo;{quote}&rdquo;
+                </blockquote>
+                <p className="mt-4 text-sm font-semibold text-ink">{name}</p>
+                <p className="mt-1 text-sm text-ink-soft">{project}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-5 text-xs text-ink-soft">Selected excerpts from public Google reviews.</p>
+          <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-1">
+            <TextLink href="https://www.google.com/maps/place/Freeman+Eclectic/@45.1027374,-93.443087,9z/data=!3m1!4b1!4m6!3m5!1s0x52b3113d13a5c72f:0x9d2a15ae40fca6ea!8m2!3d45.1027374!4d-93.443087!16s%2Fg%2F11xnpyl99t">Read all Google reviews</TextLink>
             <TextLink href="https://g.page/r/Ceqm_ECuFSqdEAE/review">Leave a Google review</TextLink>
           </div>
         </section>
