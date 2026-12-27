@@ -16,6 +16,56 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "My Weekend Is All Booked",
+    "productionFilename": "MY WEEKEND IS ALL BOOKED.png",
+    "theme": "Reading",
+    "src": "/img/my-weekend-is-all-booked-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "My Weekend Is All Booked on slate, digital cabin preview",
+    "caption": "My Weekend Is All Booked · Digital Slate Preview"
+  },
+  {
+    "name": "Friends Don’t Let Friends Wine Alone",
+    "productionFilename": "WINE BECAUSE FRIENDS DON'T LET FRIENDS WINE ALONE.png",
+    "theme": "Wine",
+    "src": "/img/friends-dont-let-friends-wine-alone-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Friends Don’t Let Friends Wine Alone on slate, digital cabin preview",
+    "caption": "Friends Don’t Let Friends Wine Alone · Digital Slate Preview"
+  },
+  {
+    "name": "Wine Because Great Stories Don’t Start With Salad",
+    "productionFilename": "WINE BECAUSE GOOD STORIES DON'T START WITH SALAD.png",
+    "theme": "Wine",
+    "src": "/img/wine-because-great-stories-dont-start-with-salad-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Wine Because Great Stories Don’t Start With Salad on slate, digital cabin preview",
+    "caption": "Wine Because Great Stories Don’t Start With Salad · Digital Slate Preview"
+  },
+  {
+    "name": "Wine Doesn’t Solve Problems",
+    "productionFilename": "WINE DOESN'T SOLVE PROBLEMS.png",
+    "theme": "Wine",
+    "src": "/img/wine-doesnt-solve-problems-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Wine Doesn’t Solve Problems on slate, digital cabin preview",
+    "caption": "Wine Doesn’t Solve Problems · Digital Slate Preview"
+  },
+  {
+    "name": "Wine Is Cheaper Than Therapy",
+    "productionFilename": "WINE IS CHEAPER THAN THERAPY.png",
+    "theme": "Wine",
+    "src": "/img/wine-is-cheaper-than-therapy-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Wine Is Cheaper Than Therapy on slate, digital cabin preview",
+    "caption": "Wine Is Cheaper Than Therapy · Digital Slate Preview"
+  },
+  {
     "name": "First I Drink Coffee Then I Do Things",
     "productionFilename": "FIRST I DRINK COFFEE THEN I DO THINGS.png",
     "theme": "Coffee & humor",
