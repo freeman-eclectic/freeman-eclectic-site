@@ -116,6 +116,7 @@ const COASTER_THEMES = [
   "Pets",
   "Reading",
   "Farm & country",
+  "Seasonal",
   "Other coaster designs",
 ] as const;
 

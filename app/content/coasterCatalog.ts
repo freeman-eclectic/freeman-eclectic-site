@@ -16,6 +16,266 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Plot Twist! I Didn’t See That Coming!",
+    "productionFilename": "PLOT TWIST.png",
+    "theme": "Reading",
+    "src": "/img/plot-twist-i-didnt-see-that-coming-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Plot Twist! I Didn’t See That Coming! on slate, digital cabin preview",
+    "caption": "Plot Twist! I Didn’t See That Coming! · Digital Slate Preview"
+  },
+  {
+    "name": "Reality Is Overrated",
+    "productionFilename": "REALITY IS OVER RATED.png",
+    "theme": "Reading",
+    "src": "/img/reality-is-overrated-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Reality Is Overrated on slate, digital cabin preview",
+    "caption": "Reality Is Overrated · Digital Slate Preview"
+  },
+  {
+    "name": "The Butler Did It",
+    "productionFilename": "THE BUTLER DID IT.png",
+    "theme": "Reading",
+    "src": "/img/the-butler-did-it-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "The Butler Did It on slate, digital cabin preview",
+    "caption": "The Butler Did It · Digital Slate Preview"
+  },
+  {
+    "name": "Trust No One",
+    "productionFilename": "TRUST NO ONE.png",
+    "theme": "Reading",
+    "src": "/img/trust-no-one-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Trust No One on slate, digital cabin preview",
+    "caption": "Trust No One · Digital Slate Preview"
+  },
+  {
+    "name": "Everyone Is a Suspect",
+    "productionFilename": "EVERYONE IS A SUSPECT.png",
+    "theme": "Reading",
+    "src": "/img/everyone-is-a-suspect-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Everyone Is a Suspect on slate, digital cabin preview",
+    "caption": "Everyone Is a Suspect · Digital Slate Preview"
+  },
+  {
+    "name": "One More Clue I Promise",
+    "productionFilename": "ONE MORE CLUE I PROMISE.png",
+    "theme": "Reading",
+    "src": "/img/one-more-clue-i-promise-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "One More Clue I Promise on slate, digital cabin preview",
+    "caption": "One More Clue I Promise · Digital Slate Preview"
+  },
+  {
+    "name": "Between Chapters I Save the World",
+    "productionFilename": "BETWEEN CHAPTERS I SAVE THE WORLD.png",
+    "theme": "Reading",
+    "src": "/img/between-chapters-i-save-the-world-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Between Chapters I Save the World on slate, digital cabin preview",
+    "caption": "Between Chapters I Save the World · Digital Slate Preview"
+  },
+  {
+    "name": "I Came, I Saw, I Bought More Books",
+    "productionFilename": "I CAME I SAW I BOUGHT MORE BOOKS.png",
+    "theme": "Reading",
+    "src": "/img/i-came-i-saw-i-bought-more-books-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "I Came, I Saw, I Bought More Books on slate, digital cabin preview",
+    "caption": "I Came, I Saw, I Bought More Books · Digital Slate Preview"
+  },
+  {
+    "name": "Just One Chapter, I Promise, Said Every Reader",
+    "productionFilename": "JUST ONE MORE CHAPTER PROMISE.png",
+    "theme": "Reading",
+    "src": "/img/just-one-chapter-i-promise-said-every-reader-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Just One Chapter, I Promise, Said Every Reader on slate, digital cabin preview",
+    "caption": "Just One Chapter, I Promise, Said Every Reader · Digital Slate Preview"
+  },
+  {
+    "name": "My Other Book Is on Another Planet",
+    "productionFilename": "MY BOOK IS ON ANOTHER PLANET.png",
+    "theme": "Reading",
+    "src": "/img/my-other-book-is-on-another-planet-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "My Other Book Is on Another Planet on slate, digital cabin preview",
+    "caption": "My Other Book Is on Another Planet · Digital Slate Preview"
+  },
+  {
+    "name": "Sorry I’m Booked Tonight",
+    "productionFilename": "SORRY I'M BOOKED TONIGHT.png",
+    "theme": "Reading",
+    "src": "/img/sorry-im-booked-tonight-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Sorry I’m Booked Tonight on slate, digital cabin preview",
+    "caption": "Sorry I’m Booked Tonight · Digital Slate Preview"
+  },
+  {
+    "name": "Sorry My Book Needs Me",
+    "productionFilename": "SORRY MY BOOK NEEDS ME.png",
+    "theme": "Reading",
+    "src": "/img/sorry-my-book-needs-me-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Sorry My Book Needs Me on slate, digital cabin preview",
+    "caption": "Sorry My Book Needs Me · Digital Slate Preview"
+  },
+  {
+    "name": "Autumn Leaves and Cozy Nights",
+    "productionFilename": "AUTUMN LEAVES AND COZY NIGHTS.png",
+    "theme": "Seasonal",
+    "src": "/img/autumn-leaves-and-cozy-nights-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Autumn Leaves and Cozy Nights on slate, digital cabin preview",
+    "caption": "Autumn Leaves and Cozy Nights · Digital Slate Preview"
+  },
+  {
+    "name": "Life Is Better in the Fall",
+    "productionFilename": "LIFE IS BETTER IN THE FALL.png",
+    "theme": "Seasonal",
+    "src": "/img/life-is-better-in-the-fall-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Life Is Better in the Fall on slate, digital cabin preview",
+    "caption": "Life Is Better in the Fall · Digital Slate Preview"
+  },
+  {
+    "name": "Bonfires, Flannel, Friends, Fall",
+    "productionFilename": "BONFIRES AND FRIENDS.png",
+    "theme": "Lakes & cabins",
+    "src": "/img/bonfires-flannel-friends-fall-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Bonfires, Flannel, Friends, Fall on slate, digital cabin preview",
+    "caption": "Bonfires, Flannel, Friends, Fall · Digital Slate Preview"
+  },
+  {
+    "name": "I Wonder What My Dogs Do When I’m at Work",
+    "productionFilename": "I WONDER WHAT MY DOGS DO WHEN I'M AT WORK.png",
+    "theme": "Pets",
+    "src": "/img/i-wonder-what-my-dogs-do-when-im-at-work-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "I Wonder What My Dogs Do When I’m at Work on slate, digital cabin preview",
+    "caption": "I Wonder What My Dogs Do When I’m at Work · Digital Slate Preview"
+  },
+  {
+    "name": "It’s Not Drinking Alone If the Dog Is Home",
+    "productionFilename": "IT'S NOT DRINKING ALONE IF THE DOG IS HOME.png",
+    "theme": "Pets",
+    "src": "/img/its-not-drinking-alone-if-the-dog-is-home-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "It’s Not Drinking Alone If the Dog Is Home on slate, digital cabin preview",
+    "caption": "It’s Not Drinking Alone If the Dog Is Home · Digital Slate Preview"
+  },
+  {
+    "name": "Tell Your Dog I Said Hi",
+    "productionFilename": "TELL YOUR DOG I SAID HI.png",
+    "theme": "Pets",
+    "src": "/img/tell-your-dog-i-said-hi-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Tell Your Dog I Said Hi on slate, digital cabin preview",
+    "caption": "Tell Your Dog I Said Hi · Digital Slate Preview"
+  },
+  {
+    "name": "Mountain Man",
+    "productionFilename": "MOUNTAIN MAN COASTER.png",
+    "theme": "Wildlife & outdoors",
+    "src": "/img/mountain-man-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Mountain Man on slate, digital cabin preview",
+    "caption": "Mountain Man · Digital Slate Preview"
+  },
+  {
+    "name": "Hello Fall",
+    "productionFilename": "HELLO FALL.png",
+    "theme": "Seasonal",
+    "src": "/img/hello-fall-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Hello Fall on slate, digital cabin preview",
+    "caption": "Hello Fall · Digital Slate Preview"
+  },
+  {
+    "name": "Just One More Chapter",
+    "productionFilename": "JUST ONE MORE CHAPTER.png",
+    "theme": "Reading",
+    "src": "/img/just-one-more-chapter-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Just One More Chapter on slate, digital cabin preview",
+    "caption": "Just One More Chapter · Digital Slate Preview"
+  },
+  {
+    "name": "Pumpkin Spice and Everything Nice",
+    "productionFilename": "PUMPKIN SPICE AND EVERYTHING NICE.png",
+    "theme": "Seasonal",
+    "src": "/img/pumpkin-spice-and-everything-nice-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Pumpkin Spice and Everything Nice on slate, digital cabin preview",
+    "caption": "Pumpkin Spice and Everything Nice · Digital Slate Preview"
+  },
+  {
+    "name": "Thankful Grateful Blessed",
+    "productionFilename": "THANKFUL GRATEFUL BLESSED.png",
+    "theme": "Seasonal",
+    "src": "/img/thankful-grateful-blessed-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Thankful Grateful Blessed on slate, digital cabin preview",
+    "caption": "Thankful Grateful Blessed · Digital Slate Preview"
+  },
+  {
+    "name": "Wine Because Adulting Is Hard and Wine Is Easy",
+    "productionFilename": "WINE BECAUSE ADULTING IS HARD AND WINE IS EASY.png",
+    "theme": "Wine",
+    "src": "/img/wine-because-adulting-is-hard-and-wine-is-easy-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Wine Because Adulting Is Hard and Wine Is Easy on slate, digital cabin preview",
+    "caption": "Wine Because Adulting Is Hard and Wine Is Easy · Digital Slate Preview"
+  },
+  {
+    "name": "Wine Because Adulting Is Optional Tonight",
+    "productionFilename": "WINE BECAUSE ADULTING IS OPTIONAL TONIGHT.png",
+    "theme": "Wine",
+    "src": "/img/wine-because-adulting-is-optional-tonight-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Wine Because Adulting Is Optional Tonight on slate, digital cabin preview",
+    "caption": "Wine Because Adulting Is Optional Tonight · Digital Slate Preview"
+  },
+  {
+    "name": "Wine Because Some Days You Just Need a Hug in a Glass and a Good Story",
+    "productionFilename": "WINE BECAUSE SOME DAYS YOU JUST NEED A HUG.png",
+    "theme": "Wine",
+    "src": "/img/wine-because-some-days-you-just-need-a-hug-in-a-glass-and-a-good-story-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Wine Because Some Days You Just Need a Hug in a Glass and a Good Story on slate, digital cabin preview",
+    "caption": "Wine Because Some Days You Just Need a Hug in a Glass and a Good Story · Digital Slate Preview"
+  },
+  {
     "name": "My Weekend Is All Booked",
     "productionFilename": "MY WEEKEND IS ALL BOOKED.png",
     "theme": "Reading",
