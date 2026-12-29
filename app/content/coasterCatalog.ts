@@ -16,6 +16,36 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Sorcerer and Spectral Dragon",
+    "productionFilename": "DND MALE  SORCERER SPECTRAL DRAGON.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/sorcerer-and-spectral-dragon-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Sorcerer and Spectral Dragon on slate, digital cabin preview",
+    "caption": "Sorcerer and Spectral Dragon · Digital Slate Preview"
+  },
+  {
+    "name": "Druid With Nature Magic",
+    "productionFilename": "DND MALE DRUID WILDLIFE NATURE MAGIC.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/druid-with-nature-magic-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Druid With Nature Magic on slate, digital cabin preview",
+    "caption": "Druid With Nature Magic · Digital Slate Preview"
+  },
+  {
+    "name": "Rogue at the Moonlit Castle",
+    "productionFilename": "DND MALE ROGUE DAGGER MOONLIT CASTLE.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/rogue-at-the-moonlit-castle-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Rogue at the Moonlit Castle on slate, digital cabin preview",
+    "caption": "Rogue at the Moonlit Castle · Digital Slate Preview"
+  },
+  {
     "name": "Plot Twist! I Didn’t See That Coming!",
     "productionFilename": "PLOT TWIST.png",
     "theme": "Reading",
