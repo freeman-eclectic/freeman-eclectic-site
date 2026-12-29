@@ -16,6 +16,146 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Female Druid and Wildlife",
+    "productionFilename": "DND FEMALE DRUID WILDLIFE NATURE MAGIC.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/female-druid-and-wildlife-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Female Druid and Wildlife on slate, digital cabin preview",
+    "caption": "Female Druid and Wildlife · Digital Slate Preview"
+  },
+  {
+    "name": "Female Rogue and Black Cat",
+    "productionFilename": "DND FEMALE ROGUE BLACK CAT MOONLIT CASTLE.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/female-rogue-and-black-cat-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Female Rogue and Black Cat on slate, digital cabin preview",
+    "caption": "Female Rogue and Black Cat · Digital Slate Preview"
+  },
+  {
+    "name": "Bard With Lute",
+    "productionFilename": "DND MALE BARD LUTE CASTLE.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/bard-with-lute-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Bard With Lute on slate, digital cabin preview",
+    "caption": "Bard With Lute · Digital Slate Preview"
+  },
+  {
+    "name": "Cleric With Holy Light",
+    "productionFilename": "DND MALE CLERIC HOLY LIGHT.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/cleric-with-holy-light-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Cleric With Holy Light on slate, digital cabin preview",
+    "caption": "Cleric With Holy Light · Digital Slate Preview"
+  },
+  {
+    "name": "Paladin With Warhorse",
+    "productionFilename": "DND MALE PALADIN SWORD SHIELD WARHORSE.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/paladin-with-warhorse-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Paladin With Warhorse on slate, digital cabin preview",
+    "caption": "Paladin With Warhorse · Digital Slate Preview"
+  },
+  {
+    "name": "Ranger and Wolf in the Mountains",
+    "productionFilename": "DND MALE RANGER BOW WOLF MOUNTAIN.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/ranger-and-wolf-in-the-mountains-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Ranger and Wolf in the Mountains on slate, digital cabin preview",
+    "caption": "Ranger and Wolf in the Mountains · Digital Slate Preview"
+  },
+  {
+    "name": "Wizard at the Arcane Castle",
+    "productionFilename": "DND MALE WIZARD ARCANE CASTLE.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/wizard-at-the-arcane-castle-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Wizard at the Arcane Castle on slate, digital cabin preview",
+    "caption": "Wizard at the Arcane Castle · Digital Slate Preview"
+  },
+  {
+    "name": "Female Fighter",
+    "productionFilename": "DND FIGHTER FEMALE.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/female-fighter-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Female Fighter on slate, digital cabin preview",
+    "caption": "Female Fighter · Digital Slate Preview"
+  },
+  {
+    "name": "Male Monk",
+    "productionFilename": "DND MONK MALE.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/male-monk-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Male Monk on slate, digital cabin preview",
+    "caption": "Male Monk · Digital Slate Preview"
+  },
+  {
+    "name": "Dragon’s Sea Treasure",
+    "productionFilename": "DRAGON'S SEA TREASURE COASTER.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/dragons-sea-treasure-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Dragon’s Sea Treasure on slate, digital cabin preview",
+    "caption": "Dragon’s Sea Treasure · Digital Slate Preview"
+  },
+  {
+    "name": "Elven Citadel",
+    "productionFilename": "ELVEN CITADEL COASTER.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/elven-citadel-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Elven Citadel on slate, digital cabin preview",
+    "caption": "Elven Citadel · Digital Slate Preview"
+  },
+  {
+    "name": "Phoenix of the Eternal Flame",
+    "productionFilename": "PHOENIX OF THE ETERNAL FLAME COASTER.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/phoenix-of-the-eternal-flame-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Phoenix of the Eternal Flame on slate, digital cabin preview",
+    "caption": "Phoenix of the Eternal Flame · Digital Slate Preview"
+  },
+  {
+    "name": "Griffin",
+    "productionFilename": "GRIFFIN COASTER.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/griffin-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Griffin on slate, digital cabin preview",
+    "caption": "Griffin · Digital Slate Preview"
+  },
+  {
+    "name": "Wizard",
+    "productionFilename": "WIZARD COASTER.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/wizard-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Wizard on slate, digital cabin preview",
+    "caption": "Wizard · Digital Slate Preview"
+  },
+  {
     "name": "Sorcerer and Spectral Dragon",
     "productionFilename": "DND MALE  SORCERER SPECTRAL DRAGON.png",
     "theme": "Fantasy & Gaming",
