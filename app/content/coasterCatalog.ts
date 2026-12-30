@@ -16,6 +16,46 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "I’ll Drink My Coffee Here or There",
+    "productionFilename": "I'LL DRINK MY COFFEE HERE OR THERE COASTER.png",
+    "theme": "Coffee & humor",
+    "src": "/img/ill-drink-my-coffee-here-or-there-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "I’ll Drink My Coffee Here or There on slate, digital cabin preview",
+    "caption": "I’ll Drink My Coffee Here or There · Digital Slate Preview"
+  },
+  {
+    "name": "Firefighter Coffee",
+    "productionFilename": "FIRE FIGHTER COFFEE.png",
+    "theme": "Coffee & humor",
+    "src": "/img/firefighter-coffee-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Firefighter Coffee on slate, digital cabin preview",
+    "caption": "Firefighter Coffee · Digital Slate Preview"
+  },
+  {
+    "name": "You Don’t Need Coffee to Wake Up",
+    "productionFilename": "YOU DON'T NEED COFFEE TO WAKE UP.png",
+    "theme": "Coffee & humor",
+    "src": "/img/you-dont-need-coffee-to-wake-up-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "You Don’t Need Coffee to Wake Up on slate, digital cabin preview",
+    "caption": "You Don’t Need Coffee to Wake Up · Digital Slate Preview"
+  },
+  {
+    "name": "Coffee Because Murder Is a Crime and I’m Not a Monster",
+    "productionFilename": "COFFEE BECAUSE MURDER IS A CRIME AND I'M NOT A MONSTER.png",
+    "theme": "Coffee & humor",
+    "src": "/img/coffee-because-murder-is-a-crime-and-im-not-a-monster-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Coffee Because Murder Is a Crime and I’m Not a Monster on slate, digital cabin preview",
+    "caption": "Coffee Because Murder Is a Crime and I’m Not a Monster · Digital Slate Preview"
+  },
+  {
     "name": "Female Ranger and Wolf",
     "productionFilename": "DND FEMALE RANGER WOLF MOUNTAIN.png",
     "theme": "Fantasy & Gaming",
