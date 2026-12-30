@@ -16,6 +16,36 @@ export type CoasterCatalogPiece = PieceSpec & {
 
 const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
   {
+    "name": "Female Ranger and Wolf",
+    "productionFilename": "DND FEMALE RANGER WOLF MOUNTAIN.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/female-ranger-and-wolf-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Female Ranger and Wolf on slate, digital cabin preview",
+    "caption": "Female Ranger and Wolf · Digital Slate Preview"
+  },
+  {
+    "name": "Female Cleric and Wolf",
+    "productionFilename": "DND FEMALE CLERIC HOLY LIGHT WOLF.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/female-cleric-and-wolf-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Female Cleric and Wolf on slate, digital cabin preview",
+    "caption": "Female Cleric and Wolf · Digital Slate Preview"
+  },
+  {
+    "name": "Female Paladin and Warhorse",
+    "productionFilename": "DND FEMALE PALADIN CASTLE WARHORSE.png",
+    "theme": "Fantasy & Gaming",
+    "src": "/img/female-paladin-and-warhorse-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "Female Paladin and Warhorse on slate, digital cabin preview",
+    "caption": "Female Paladin and Warhorse · Digital Slate Preview"
+  },
+  {
     "name": "Female Druid and Wildlife",
     "productionFilename": "DND FEMALE DRUID WILDLIFE NATURE MAGIC.png",
     "theme": "Fantasy & Gaming",
