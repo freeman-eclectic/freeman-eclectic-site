@@ -1,3 +1,4 @@
+import { ProductPageLinks } from "~/components/ProductLanding";
 import { siteMeta } from "~/lib/siteMeta";
 import type { Route } from "./+types/for-business";
 import { AshStrip } from "~/components/AshStrip";
@@ -168,6 +169,7 @@ export default function ForBusiness() {
               We put your logo and your wording on pieces carved and engraved in wood, slate,
               glass, metal, and acrylic. You see a mockup and approve it before anything is cut.
             </p>
+            <ProductPageLinks group="business" tone="slate" />
             <p className="mt-5 flex flex-wrap items-center gap-x-2 text-sm text-cream-dimmer">
               <TextLink href={CONTACT_FORM_URL} tone="khaki">
                 Request a quote

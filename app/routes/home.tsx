@@ -1,3 +1,4 @@
+import { ProductPageLinks } from "~/components/ProductLanding";
 import { siteMeta } from "~/lib/siteMeta";
 import type { Route } from "./+types/home";
 import { AshStrip } from "~/components/AshStrip";
@@ -60,7 +61,7 @@ export default function Home() {
               people together.
             </h1>
             <p className="mt-7 max-w-[620px] text-[19px] leading-[1.62] text-cream-dim">
-              Family games for nights away from screens. Coasters that start conversations.
+              Handcrafted cribbage boards and wooden family games for nights away from screens. Engraved slate coasters that start conversations.
               Personalized gifts and awards that preserve memories. Crafted in a small Minnesota
               shop for the people and moments that matter.
             </p>
@@ -86,6 +87,7 @@ export default function Home() {
               <TextLink href="#home-customer-reviews" tone="khaki">Customer reviews</TextLink>
               <TextLink href="https://g.page/r/Ceqm_ECuFSqdEAE/review" tone="khaki">Leave a Google review</TextLink>
             </div>
+            <ProductPageLinks tone="slate" />
             </div>
             <figure className="m-0 bg-ground p-3 text-ink shadow-print">
               <GalleryPhotograph {...heroPrints[1]} eager />

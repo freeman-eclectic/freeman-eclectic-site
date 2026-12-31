@@ -1,3 +1,4 @@
+import { ProductPageLinks } from "~/components/ProductLanding";
 import { siteMeta } from "~/lib/siteMeta";
 import { useEffect, useState, type CSSProperties } from "react";
 import { useSearchParams } from "react-router";
@@ -424,6 +425,7 @@ export default function ForYourTable() {
               <a href="#coaster-theme-browser" className="border border-ink px-4 py-2 text-sm font-semibold text-ink hover:bg-ground">Slate coasters</a>
               <a href="#table-bottle-openers" className="border border-amber-deep bg-amber-deep px-4 py-2 text-sm font-semibold text-white hover:bg-amber">Scenic bottle openers</a>
             </nav>
+            <ProductPageLinks group="table" />
             <p className="mt-3 flex flex-wrap items-center gap-x-3 text-[15px] text-ink-soft">
               <TextLink href="/contact#product-inquiries">Ask about a piece</TextLink>
               <span className="text-brass" aria-hidden="true">
