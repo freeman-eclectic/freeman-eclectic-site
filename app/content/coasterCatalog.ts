@@ -2117,14 +2117,14 @@ const ALL_CANDIDATE_COASTERS: CoasterCatalogPiece[] = [
     caption: "READING IS MY HAPPY PLACE — production artwork preview",
   },
   {
-    name: "I READ PAST MY BEDTIME",
-    productionFilename: "I READ PAST MY BEDTIME.png",
-    theme: "Reading",
-    src: "/img/coaster-artwork-i-read-past-my-bedtime.webp",
-    w: 240,
-    h: 240,
-    alt: "Exact production engraving artwork preview for I READ PAST MY BEDTIME (not a photograph of a completed slate coaster)",
-    caption: "I READ PAST MY BEDTIME — production artwork preview",
+    "name": "I Read Past My Bedtime Every Night",
+    "productionFilename": "I READ PAST MY BEDTIME.png",
+    "theme": "Reading",
+    "src": "/img/i-read-past-my-bedtime-every-night-slate-cabin-edge.webp",
+    "w": 1254,
+    "h": 1254,
+    "alt": "I Read Past My Bedtime Every Night on slate, digital cabin preview",
+    "caption": "I Read Past My Bedtime Every Night · Digital Slate Preview"
   },
   {
     name: "THE BOOK IS BETTER THAN THE MOVIE",
